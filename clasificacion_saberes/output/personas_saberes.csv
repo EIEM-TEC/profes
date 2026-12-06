@@ -22,7 +22,7 @@ HJQ0,Herberth Jackson Quirós,DPI;MSF;EDM;IEM,CYD;IMM;IMM;INS,DPI - Dibujo para 
 IVG0,Ignacio del Valle Granados,TTC;IEM;GEE,IMM;INS;INS,TTC - Termodinámica y transferencia de calor; IEM - Instalaciones electromecánicas; GEE - Gestión de la energía
 JAC0,Juan Pablo Arias Cartín,IEM,INS,IEM - Instalaciones electromecánicas
 JMH0,Julio Andrés Morera Hidalgo,MSF;GEE,IMM;INS,MSF - Mecánica de sólidos y fluidos; GEE - Gestión de la energía
-LSM0,Laura Salas Moya,ADP;DPI;MSF;IEM,FPH;CYD;IMM;INS,ADP - Administración de proyectos; DPI - Dibujo para ingeniería; MSF - Mecánica de sólidos y fluidos; IEM - Instalaciones electromecánicas
+LSM0,Laura Salas Moya,HIP;ADP;DPI;MSF;IEM,FPH;CYD;IMM;INS,ADP - Administración de proyectos; DPI - Dibujo para ingeniería; MSF - Mecánica de sólidos y fluidos; IEM - Instalaciones electromecánicas
 LAR0,Lisandro Araya Rodriguez,CEE;SCA,IEE;AUT,CEE - Circuitos eléctricos y electrónica; SCA - Sistemas de control y automatización
 LMC0,Luis Carlos Muñoz Chacón,ADP;IEM;GAE;DTE,FPH;INS;INS;INS,ADP - Administración de proyectos; IEM - Instalaciones electromecánicas; GAE - Sistemas de generación y almacenamiento de energía; DTE - Sistemas de distribución y transmisión de energía eléctrica
 LCR0,Luis Felipe Córdoba Ramírez,DPI;MSF;MAN,CYD;IMM;IMM,DPI - Dibujo para ingeniería; MSF - Mecánica de sólidos y fluidos; MAN - Manufactura
@@ -41,7 +41,7 @@ ECV0,Erick Chinchilla Vargas,ADP;CEE;IYT;MYS;SCA;ISC,FPH;IEE;IEE;AUT;AUT;SCF,ADP
 SFM0,Sofía Jimenez Monge,HIP;IEM,FPH;INS,HIP - Habilidades interpersonales; IEM - Instalaciones electromecánicas
 BMC0,Bryan Mesen Campos,IEM,INS,IEM - Instalaciones electromecánicas
 DMH0,Diana Morales Hidalgo,HIP;IEM,FPH;INS,HIP - Habilidades interpersonales; IEM - Instalaciones electromecánicas
-NRQ0,Natalia Rojas Quesada,IEM,INS,IEM - Instalaciones electromecánicas
+NRQ0,Natalia Rojas Quesada,HIP;IEM,INS,IEM - Instalaciones electromecánicas
 MSQ0,Marilyn Solano Quesada,HIP;IEM,FPH;INS,HIP - Habilidades interpersonales; IEM - Instalaciones electromecánicas
 AAV0,Alejandro Arroyo Valle,IYT;SCA;EYD;ASE;AYD;AIA,IEE;AUT;ADD;SCF;SCF;SCF,IYT - Instrumentación y transductores; SCA - Sistemas de control y automatización; EYD - Estadística y diseño de experimentos; ASE - Aplicaciones de sistemas embebidos; AYD - Automatización y digitalización; AIA - Aplicaciones de Inteligencia Artificial
 ALL0,Ana Laura Loría,HIP;DPI;CEE;SCA,FPH;CYD;IEE;AUT,HIP - Habilidades interpersonales; DPI - Dibujo para ingeniería; CEE - Circuitos eléctricos y electrónica; SCA - Sistemas de control y automatización
