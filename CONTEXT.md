@@ -3,6 +3,7 @@
 One job: maintain faculty evidence and generate the selected faculty product.
 
 ## Inputs
+- Reference for manual classification decisions: [CHAT_CONTEXT.md](CHAT_CONTEXT.md).
 - Working: the relevant numbered source CSVs, starting with `00_datos.csv`
   and `01_grados.csv`; `process.py` names the complete CV input list.
 - Reference: `README.md`, `process.py`, `yamls/0_create_CVs.py`, and the
