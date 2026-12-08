@@ -1,0 +1,255 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "COZ0",
+  "datos": {
+    "nombre": "Carlos Otárola Zúñiga",
+    "cedula": "111390411",
+    "titulo": "M.Sc.",
+    "telefono": "25509372",
+    "correo": "cotarola@itcr.ac.cr",
+    "oficina": "4",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-1827-788X",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/06/2011",
+    "colegio": "CFIA",
+    "idCol": "IM-17057",
+    "incCol": "20/04/2006"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería Mecánica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2005"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Sistemas Modernos de Manufactura",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2013"
+    }
+  ],
+  "experiencia_industria": [
+    {
+      "empresa": "Agilis Engineering",
+      "puesto": "Ingeniero de Diseño Mecánico",
+      "inicio": "01/01/2008",
+      "fin": "01/01/2011",
+      "descripcion": "Diseño mecánico de componentes de turbinas de gas"
+    }
+  ],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Producción científica en ingeniería de dispositivos de fusión a pequeña escala"
+    },
+    {
+      "area": "Manufactura Aditiva aplicada en dispositivos pequeños"
+    }
+  ],
+  "cursos": [
+    {
+      "codCurso": "MI3103",
+      "curso": "Procesos de Manufactura"
+    },
+    {
+      "codCurso": "MI2101",
+      "curso": "Dibujo Técnico"
+    },
+    {
+      "codCurso": "MI3117",
+      "curso": "Dinámica"
+    }
+  ],
+  "publicaciones": [
+    {
+      "titulo": "Propuesta metodológica de caracterización del mercado de la biomasa para fines energéticos, caso del arroz costarricense",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Laura Patricia Brenes-Peralta",
+        "María Fernanda Jiménez-Morales",
+        "Dagoberto Arias-Aguilar",
+        "Juan Carlos Valverde-Otárola",
+        "Manuel Masís-Jiménez",
+        "Daniela Valverde-Rodríguez",
+        "Rooel Campos-Rodríguez"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "1",
+      "doi": "10.18845/tm.v35i7.6337",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Influence of 3D printing settings on mechanical properties of ABS at room temperature and 77 K",
+      "revista": "Additive Manufacturing",
+      "tipo": "journal-article",
+      "autores": [
+        "F. Saenz",
+        "C. Otarola",
+        "K. Valladares",
+        "J. Rojas"
+      ],
+      "año": "2021",
+      "mes": "3",
+      "dia": "",
+      "doi": "10.1016/j.addma.2021.101841",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Revisión de los perfiles aerodinámicos apropiados para turbinas eólicas de eje horizontal y de pequeña escala en zonas boscosas",
+      "revista": "Revista Lasallista de Investigación",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Mariana Montenegro-Montero",
+        "Carlos Otárola"
+      ],
+      "año": "2020",
+      "mes": "9",
+      "dia": "7",
+      "doi": "10.22507/rli.v17n1a22",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Implementation of stellarator of Costa Rica 1 SCR-1",
+      "revista": "2015 IEEE 26th Symposium on Fusion Engineering (SOFE)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "V.I. Vargas",
+        "J. Mora",
+        "C. Otarola",
+        "E. Zamora",
+        "J. Asenjo",
+        "A. Mora",
+        "E. Villalobos"
+      ],
+      "año": "2015",
+      "mes": "5",
+      "dia": "",
+      "doi": "10.1109/SOFE.2015.7482321",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Constructing a small modular stellarator in Latin America",
+      "revista": "Journal of Physics: Conference Series",
+      "tipo": "journal-article",
+      "autores": [
+        "V I Vargas",
+        "J Mora",
+        "J Asenjo",
+        "E Zamora",
+        "C Otárola",
+        "L Barillas",
+        "J Carvajal-Godínez",
+        "J González-Gómez",
+        "C Soto-Soto",
+        "C Piedras"
+      ],
+      "año": "2015",
+      "mes": "3",
+      "dia": "24",
+      "doi": "10.1088/1742-6596/591/1/012016",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Engineering of the Stellarator of Costa Rica: SCR-1",
+      "revista": "Journal of Physics: Conference Series",
+      "tipo": "journal-article",
+      "autores": [
+        "J Mora",
+        "V I Vargas",
+        "C Otarola",
+        "C Piedra",
+        "W Jimenez",
+        "L Esquivel",
+        "R Esquivel",
+        "K Sanchez",
+        "J Gonzalez",
+        "J Asenjo",
+        "L Fonseca"
+      ],
+      "año": "2015",
+      "mes": "3",
+      "dia": "24",
+      "doi": "10.1088/1742-6596/591/1/012017",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Engineering issues to the stellerator of Costa Rica 1",
+      "revista": "2013 IEEE 25th Symposium on Fusion Engineering (SOFE)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "V. I. Vargas",
+        "J. Mora",
+        "J. Asenjo",
+        "E. Zamora",
+        "C. Otarola",
+        "J. Carvajal-Godinez",
+        "J. Gonzalez-Gomez",
+        "C. Soto-Soto",
+        "C. Piedras",
+        "L. Barillas",
+        "C. Ribeiro"
+      ],
+      "año": "2013",
+      "mes": "6",
+      "dia": "",
+      "doi": "10.1109/sofe.2013.6635443",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/01/2014"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "IEEE",
+      "nombre": " Nuclear and Plasma Science Society",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [
+    {
+      "titulo": "Construction, Commissioning and first Results of the Costa Rican Stellarator SCR-",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Engineering, fabrication, tests and status of the Costa Rican SCR-1 stellarator",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Progress on small modular stellarator SCR-1",
+      "motivo": "sin_coincidencia"
+    }
+  ],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "4",
+      "licTotal": "16",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

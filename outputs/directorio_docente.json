@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "personas": [
+    {
+      "codigo": "JRH0",
+      "nombre": "Juan José Rojas Hernández",
+      "titulo": "Dr.-Ing."
+    },
+    {
+      "codigo": "HEV0",
+      "nombre": "Herson Esquivel Vargas",
+      "titulo": "Ph.D."
+    },
+    {
+      "codigo": "LCR0",
+      "nombre": "Luis Felipe Córdoba Ramírez",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "CVS0",
+      "nombre": "Christopher Vega Sánchez",
+      "titulo": "Ph.D."
+    },
+    {
+      "codigo": "NUS0",
+      "nombre": "Noel Jacob Ureña Sandí",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "JGF0",
+      "nombre": "Juan Luis Guerrero Fernández",
+      "titulo": "Ph.D."
+    },
+    {
+      "codigo": "HJQ0",
+      "nombre": "Herberth Jackson Quirós",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "COZ0",
+      "nombre": "Carlos Otárola Zúñiga",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "VJH0",
+      "nombre": "Víctor Julio Hernández",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "LGG0",
+      "nombre": "Luis Gómez Gutierrez",
+      "titulo": "Mag."
+    },
+    {
+      "codigo": "AGZ0",
+      "nombre": "Alberto Garro Zavaleta",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "OGC0",
+      "nombre": "Osvaldo Guerrero Castro",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "LMS0",
+      "nombre": "Luis Diego Murillo Soto",
+      "titulo": "Dr.-Ing."
+    },
+    {
+      "codigo": "SMO0",
+      "nombre": "Sebastián Mata Ortega",
+      "titulo": "Mag."
+    },
+    {
+      "codigo": "CPS0",
+      "nombre": "Carlos Piedra Santamaria",
+      "titulo": "Mag."
+    },
+    {
+      "codigo": "FBG0",
+      "nombre": "Francisco Bonilla Guido",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "GBG0",
+      "nombre": "Greivin Barahona Guzmán",
+      "titulo": "Mag."
+    },
+    {
+      "codigo": "GGR0",
+      "nombre": "Gustavo Gomez Ramirez",
+      "titulo": "Dr.-Ing."
+    },
+    {
+      "codigo": "GRN0",
+      "nombre": "Gustavo Richmond Navarro",
+      "titulo": "Dr.-Ing."
+    },
+    {
+      "codigo": "IVG0",
+      "nombre": "Ignacio del Valle Granados",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "JGC0",
+      "nombre": "Joshua Guzmán Conejo",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "JMJ0",
+      "nombre": "Juan José Montero Jiménez",
+      "titulo": "Dr.-Ing."
+    },
+    {
+      "codigo": "JAC0",
+      "nombre": "Juan Pablo Arias Cartín",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "JMH0",
+      "nombre": "Julio Andrés Morera Hidalgo",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "JRG0",
+      "nombre": "Julio César Rojas Gómez",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "LSM0",
+      "nombre": "Laura Salas Moya",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "LAR0",
+      "nombre": "Lisandro Araya Rodriguez",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "MMC0",
+      "nombre": "Manuel Francisco Mata Coto",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "NVP0",
+      "nombre": "Nicolás Vaquerano Pineda",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "OMR0",
+      "nombre": "Oscar Monge Ruiz",
+      "titulo": "Mag."
+    },
+    {
+      "codigo": "REH0",
+      "nombre": "Rodolfo Elizondo Hernandez",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "FMG0",
+      "nombre": "Frank Marín Guillén",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "LCG0",
+      "nombre": "Luis Chévez Gómez",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "MJC0",
+      "nombre": "Maximino Jiménez Ceciliano",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "MBC0",
+      "nombre": "Marvin Bermúdez Chacón",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "JPS0",
+      "nombre": "Juan Francisco Piedra Segura",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "SMC0",
+      "nombre": "Suzanne Melara Cruz",
+      "titulo": "Lic."
+    },
+    {
+      "codigo": "GMJ0",
+      "nombre": "Gonzalo Mora Jiménez",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "LMC0",
+      "nombre": "Luis Carlos Muñoz Chacón",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "RMC0",
+      "nombre": "Rosa Matarrita Chaves",
+      "titulo": "M.Sc."
+    },
+    {
+      "codigo": "ECV0",
+      "nombre": "Erick Chinchilla Vargas",
+      "titulo": ""
+    },
+    {
+      "codigo": "SFM0",
+      "nombre": "Sofía Jimenez Monge",
+      "titulo": ""
+    },
+    {
+      "codigo": "BMC0",
+      "nombre": "Bryan Mesen Campos",
+      "titulo": ""
+    },
+    {
+      "codigo": "DMH0",
+      "nombre": "Diana Morales Hidalgo",
+      "titulo": ""
+    },
+    {
+      "codigo": "NRQ0",
+      "nombre": "Natalia Rojas Quesada",
+      "titulo": ""
+    },
+    {
+      "codigo": "MSQ0",
+      "nombre": "Marilyn Solano Quesada",
+      "titulo": ""
+    },
+    {
+      "codigo": "AAV0",
+      "nombre": "Alejandro Arroyo Valle",
+      "titulo": ""
+    },
+    {
+      "codigo": "ALL0",
+      "nombre": "Ana Laura Loría",
+      "titulo": ""
+    },
+    {
+      "codigo": "AAG0",
+      "nombre": "Andrés Arguello Guillén",
+      "titulo": ""
+    },
+    {
+      "codigo": "AVH0",
+      "nombre": "Anyelo Vargas Hernández",
+      "titulo": ""
+    },
+    {
+      "codigo": "CMM0",
+      "nombre": "Carlos Montoya Marín",
+      "titulo": ""
+    },
+    {
+      "codigo": "DGR0",
+      "nombre": "Diego Gómez Rivera",
+      "titulo": ""
+    },
+    {
+      "codigo": "EMP0",
+      "nombre": "Emmanuel Muñoz Peña",
+      "titulo": ""
+    },
+    {
+      "codigo": "JBC0",
+      "nombre": "Jenifer Brenes Casasola",
+      "titulo": ""
+    },
+    {
+      "codigo": "JOS0",
+      "nombre": "Jose Miguel Ocampo Solano",
+      "titulo": ""
+    },
+    {
+      "codigo": "LAC0",
+      "nombre": "Luis Diego Araya Campos",
+      "titulo": ""
+    },
+    {
+      "codigo": "MJA0",
+      "nombre": "María Jesús Amador Orozco",
+      "titulo": ""
+    },
+    {
+      "codigo": "SMG0",
+      "nombre": "Sofia Madrigal Gamboa",
+      "titulo": ""
+    }
+  ],
+  "source_sha256": {
+    "personas.json": "890e0b86c9595218a978a8b28bd4a06d0aa6db95f7dceaee9a44a31cae4ee2fd",
+    "personas/JRH0.json": "36be52c12a7989b5cf67549976d82c312dcd70dc8af33130603114ad115105bf",
+    "personas/HEV0.json": "039f8d49e4e29a2c4445bdc76c6d35e8615ae8cc481c7d609e13d635922adefd",
+    "personas/LCR0.json": "ac128b33bcae445bf58ef856bc899ef34fb3bd8a900c575681eda9cce9a08b39",
+    "personas/CVS0.json": "5dfa16e8a136bdf22d539c31fc82fa0d52d688cc544de53e126cda8b0c4cee01",
+    "personas/NUS0.json": "19b3e9ed65a6722ed9fd86f6111de8946b8770543254985aafcbb682b7eb5e65",
+    "personas/JGF0.json": "bb21db038796ecdf2428b0973909f5138b1bb46654c3ffab6059a27946a49c76",
+    "personas/HJQ0.json": "a15b2f2c519b5b70907306b65894b5293697a57d2a16242bee3c39d5cb5894cb",
+    "personas/COZ0.json": "369212b60294f7016541cd550949dfb7c9657320e6fe87e36c511e0687acc6aa",
+    "personas/VJH0.json": "7f820a9ca854945ad39581ba9489bcf5ef4c67d28119372651d5a701b867095e",
+    "personas/LGG0.json": "5e9795dc86067cf849cc484c03d46403be787445f6cf9fc2e5fdcc4fc6436ed7",
+    "personas/AGZ0.json": "7d3d8396c2b0ada5f6d9aaff50576a4fc7a93ead4ed778e89404d3f7ec5dc58f",
+    "personas/OGC0.json": "c7e7a8b66a5fcc2603a7a544b41b2020f400cb44c5fa942dfe39e36939405b83",
+    "personas/LMS0.json": "0b49ce02eddd14e55e5f037661dae95186f15379005b9f9d5088c69da7b67b23",
+    "personas/SMO0.json": "c4bb28a0006d1e325ebf6855b016b0d5ed265e32eac8bc74447a54b559673543",
+    "personas/CPS0.json": "e1affa548c218949a68f73be9c4b4389f8335b992d179c327d17b6cc8e25f1c1",
+    "personas/FBG0.json": "e415b5a4363e0ab7c016b3d9d6556e0b99ca41305e987d45f4876ddb795605c8",
+    "personas/GBG0.json": "61d61711246cb3ba3437b0d56a78a98a13b2de003be958b15d12ccbc085fdd1a",
+    "personas/GGR0.json": "a895ce8e5db18a298eafb42948ae4919f10beedf2154cef7ce05a5cd9686b9c5",
+    "personas/GRN0.json": "8417d0c727534b0b2267dd6c82807f0a1e8b6c33d05472243c3e1804d5bb6fdd",
+    "personas/IVG0.json": "d01a241311bff1f8d53a5a05578df1e925a390741ed87941f10ca897f44d6111",
+    "personas/JGC0.json": "621d94317ed2b63098491aeffbce835a97778a8417daefab0851f61cf91a552b",
+    "personas/JMJ0.json": "93f87648b3f65d3709b53a40964cdefbb3c9bbe2e9b2182699ce96335ecc283d",
+    "personas/JAC0.json": "b171a997afc8fa70a2e344f5aa4574b5995fd0b8b9cd07e1e7e57bc1249a528a",
+    "personas/JMH0.json": "eb4f1079ccf12cb13cbcdfe9432189df969d82afaac0a5b330890e06d58fe1ff",
+    "personas/JRG0.json": "b0ff9df7b90688e7dc63a322b9e4c35a88eeecfc3635618115465e3906eb7e34",
+    "personas/LSM0.json": "d7044375a8cc977d9dec92acd0b88e79ec4088f8f048e59e564acc6ae5642399",
+    "personas/LAR0.json": "ba7fc9c9fc76564045de4f00695779a4f219947e67e5e8a6235229d24f2ecaa4",
+    "personas/MMC0.json": "90446e7330ba55a7687ee041d63656397df55b65e7f287962976ef013dee3873",
+    "personas/NVP0.json": "4e2d8fb81fc57e661644643b0ec5623505ac092b2e8e6dbaba067df81201de5c",
+    "personas/OMR0.json": "c4cefe8f5834337c12f479555a761752b8849c244e24647c0e9f75f932c4c2cf",
+    "personas/REH0.json": "22ef13b0c24eb775ac7717b1a633e41946654c2eccdcb7e6a0c21379371b711d",
+    "personas/FMG0.json": "5eff4dd2f8ccbc34aebd48489abb46df80ef7a3a9e60e0187b5cb89e154cc453",
+    "personas/LCG0.json": "3fe873f301bfcf56b85bb21fa6c11b355c26b6c84a782e0ed0c46d58e158434d",
+    "personas/MJC0.json": "caf04ba1f193a06ebbf67c75a114741a6691922b4c47902dd92a8ea406af33f5",
+    "personas/MBC0.json": "c7fd7a8da6c9118ac02757058761113911aa71381eedcdd971cef0da39994760",
+    "personas/JPS0.json": "398fb7903c6550506fb9a8f979de167e8e41a8bd5abacf11a3853a785c050cac",
+    "personas/SMC0.json": "53730b952e5a0b525767a4eba42ff9635def6ad9077eff0466e2ea30e2d69980",
+    "personas/GMJ0.json": "8ea7ffa8129762504af66b1b10337adc1a92abaefc4aac82c70e053a4ffa5c3a",
+    "personas/LMC0.json": "bd365a6466f321a3923e4a04e2f2d95bac67f361d50ca4e20cb2ee56c957b352",
+    "personas/RMC0.json": "1a75d80df43d73dcf5b194b8092cf964b598237924f7edbb59b1d107d95c2ea4",
+    "personas/ECV0.json": "0c9c74f25c961040befa183a19bc3e390a348870b889f248b4637791f57ea53a",
+    "personas/SFM0.json": "0fce323b1c59ad005a5e76b7d7942668e94328dc813b0753fa5c04ce1a5b8d60",
+    "personas/BMC0.json": "a1dc2bb7e35fb99f7c1c26350a5568ee7d749d5c6ecd62a3e3d44b0d0c95f2d7",
+    "personas/DMH0.json": "fe125e565405cf7378928c722498db86ead8625a7b8d0c2ba67c678b2111aa19",
+    "personas/NRQ0.json": "faf849a010d1469e17130af8095567226cab5205ad470440e90eaa7643754234",
+    "personas/MSQ0.json": "bb355b678c8e4aba7ff31585684bca711db6358c10947c076f8bbab1f554ca27",
+    "personas/AAV0.json": "f7f589bd51d88836dbfe952ee3ba8519579306f9301497d9b0ed396c621d0970",
+    "personas/ALL0.json": "c16128f3e37c04d9c95bf078874f8e9137ef9fc6b56f5a5228b9465941c41376",
+    "personas/AAG0.json": "b217cecad68022c7c49563defb647457e75757e44291331e0492c03a1767b617",
+    "personas/AVH0.json": "33422569844ca82cdf7851260f7acc43a290d792e5dc0b72bedf69bc13142891",
+    "personas/CMM0.json": "c5aa685c12ddea1a6d59e0cee581c1d321c7dc5ed61c4814912f6f20884e0dea",
+    "personas/DGR0.json": "598f1dd7c1808162d90dffe3fa40dc3fa1fe5af4422133d34283ad2e34f531a0",
+    "personas/EMP0.json": "2426a9ff60e2ec9ce3a8350a440c966f39a1cf6a313570c6463ccfbd10d42bc6",
+    "personas/JBC0.json": "c0d8ce3823accad07224c10c36a7bc3597ec7e374c4183b7560e27ba7d27b561",
+    "personas/JOS0.json": "bb47f8c821fb7fe0f35b4da1c693d0b47efc85f8f4d1973e750fa1dbddb90eba",
+    "personas/LAC0.json": "6ecd38d7042c16ba0a8afee961bf38a36bd3d57782dacde5dac8326befa7e401",
+    "personas/MJA0.json": "e1e1eba4d93eff43c59f467d1af4751c311096154d16b8812d5661e4310e0492",
+    "personas/SMG0.json": "a0c50b6d5ef574934c00dde5110b6db1699f37be5ca16416be52ee0f1ab5c2e1"
+  }
+}

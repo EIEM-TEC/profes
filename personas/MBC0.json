@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "MBC0",
+  "datos": {
+    "nombre": "Marvin Bermúdez Chacón",
+    "cedula": "112700623",
+    "titulo": "Lic.",
+    "telefono": "86228623",
+    "correo": "mabermudez@itcr.ac.cr",
+    "oficina": "216",
+    "escuela": "Ingeniería en Seguridad Laboral e Higiene Industrial",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Contratado por tiempo definido",
+    "fechaCon": "30/01/2017",
+    "colegio": "CFIA",
+    "idCol": "IMI-23275",
+    "incCol": "13/10/2011"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2011"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Control de agentes químicos y sistemas de ventilación Industrial"
+    },
+    {
+      "area": "Simulación CFD"
+    },
+    {
+      "area": "Seguridad eléctrica"
+    },
+    {
+      "area": "Protección contra incendios"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2017"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "10",
+      "licTotal": "10",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

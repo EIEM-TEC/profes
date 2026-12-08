@@ -1,0 +1,181 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "HEV0",
+  "datos": {
+    "nombre": "Herson Esquivel Vargas",
+    "cedula": "304100380",
+    "titulo": "Ph.D.",
+    "telefono": "88131925",
+    "correo": "h.esquivelvargas@itcr.ac.cr",
+    "oficina": "13",
+    "escuela": "Ingeniería en Computación",
+    "sede": "Cartago",
+    "orcid": "0009-0009-9828-6775",
+    "tipoNom": "Contratado por tiempo definido",
+    "fechaCon": "01/02/2012",
+    "colegio": "CPIC",
+    "idCol": "06198",
+    "incCol": ""
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Computación",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2008"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ciencias de la Computación con énfasis en Telemática",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2012"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ciencias de la Computación con énfasis en Ciberseguridad",
+      "institucion": "Instituto Kerckhoffs - Universidades de Twente, Eindhoven y Nijmegen",
+      "pais": "Holanda",
+      "año": "2016"
+    },
+    {
+      "grado": "Doctorado",
+      "campo": "Ciberseguridad",
+      "institucion": "Universidad de Twente",
+      "pais": "Holanda",
+      "año": "2022"
+    }
+  ],
+  "experiencia_industria": [
+    {
+      "empresa": "Instituto Nacional de Biodiversidad",
+      "puesto": "Desarrollador de software",
+      "inicio": "01/01/2008",
+      "fin": "01/12/2009",
+      "descripcion": ""
+    },
+    {
+      "empresa": "Instituto Nacional de Biodiversidad",
+      "puesto": "Administrador de la red y encargado de seguridad informatica",
+      "inicio": "01/01/2010",
+      "fin": "01/12/2011",
+      "descripcion": ""
+    }
+  ],
+  "idiomas": [
+    {
+      "idioma": "Inglés",
+      "detalle": "nivel avanzado"
+    },
+    {
+      "idioma": "Neerlandés",
+      "detalle": "nivel básico"
+    },
+    {
+      "idioma": "Italiano",
+      "detalle": "nivel básico"
+    }
+  ],
+  "areas_interes": [],
+  "cursos": [],
+  "publicaciones": [
+    {
+      "titulo": "Identifying Near-Optimal Single-Shot Attacks on ICSs with Limited Process Knowledge",
+      "revista": "Lecture Notes in Computer Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Herson Esquivel-Vargas",
+        "John Henry Castellanos",
+        "Marco Caselli",
+        "Nils Ole Tippenhauer",
+        "Andreas Peter"
+      ],
+      "año": "2022",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-031-09234-3_9",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "BACGraph: Automatic Extraction of Object Relationships in the BACnet Protocol",
+      "revista": "2021 51st Annual IEEE/IFIP International Conference on Dependable Systems and Networks - Supplemental Volume (DSN-S)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Herson Esquivel-Vargas",
+        "Marco Caselli",
+        "Andreas Peter"
+      ],
+      "año": "2021",
+      "mes": "6",
+      "dia": "",
+      "doi": "10.1109/DSN-S52858.2021.00029",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Putting Attacks in Context: A Building Automation Testbed for Impact Assessment from the Victim’s Perspective",
+      "revista": "Lecture Notes in Computer Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Herson Esquivel-Vargas",
+        "Marco Caselli",
+        "Geert Jan Laanstra",
+        "Andreas Peter"
+      ],
+      "año": "2020",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-030-52683-2_3",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "BACRank: Ranking Building Automation and Control System Components by Business Continuity Impact",
+      "revista": "Lecture Notes in Computer Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Herson Esquivel-Vargas",
+        "Marco Caselli",
+        "Erik Tews",
+        "Doina Bucur",
+        "Andreas Peter"
+      ],
+      "año": "2019",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-030-26601-1_13",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Automatic Deployment of Specification-based Intrusion Detection in the BACnet Protocol",
+      "revista": "Proceedings of the 2017 Workshop on Cyber-Physical Systems Security and PrivaCy",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Herson Esquivel-Vargas",
+        "Marco Caselli",
+        "Andreas Peter"
+      ],
+      "año": "2017",
+      "mes": "11",
+      "dia": "3",
+      "doi": "10.1145/3140241.3140244",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/02/2012"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "5",
+    "ensVirt": "4"
+  }
+}

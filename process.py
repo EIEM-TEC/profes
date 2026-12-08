@@ -1,13 +1,22 @@
 import pandas as pd
 import yaml
 import os
+from pathlib import Path
+import argparse
+from cv_data import CVData
 from datetime import date, datetime
 
+ROOT = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser(description='Generar YAML de CV desde perfiles JSON')
+parser.add_argument('--data-root', type=Path, default=ROOT)
+parser.add_argument('--output-dir', type=Path)
+args = parser.parse_args()
+DATA = CVData(args.data_root)
 today = date.today()
 
 
-def read_csv(path):
-    return pd.read_csv(path, dtype=str, keep_default_na=False)
+def read_source(name):
+    return DATA.dataframe(name)
 
 
 def clean_text(value):
@@ -30,26 +39,26 @@ def int_or_zero(value):
         return 0
 
 
-# === Cargar los csv con los datos de los profes ===
-datos = read_csv("00_datos.csv")
-grados = read_csv("01_grados.csv")
-experi = read_csv("02_experiencia_industria.csv")
-idiomas = read_csv("03_idiomas.csv")
-areas = read_csv("04_areas_interes.csv")
-cursos = read_csv("05_cursos.csv")
-publicaciones = read_csv("06_publicaciones.csv")
-carrera = read_csv("07_carrera.csv")
-proyect = read_csv("08_proyectos_inv_ext.csv")
+# === Cargar vistas de los perfiles JSON ===
+datos = read_source("datos")
+grados = read_source("grados")
+experi = read_source("experiencia_industria")
+idiomas = read_source("idiomas")
+areas = read_source("areas_interes")
+cursos = read_source("cursos")
+publicaciones = read_source("publicaciones")
+carrera = read_source("carrera")
+proyect = read_source("proyectos_inv_ext")
 proyect["codigo"] = proyect["codigo"].apply(
     lambda value: [codigo.strip() for codigo in clean_text(value).split(";") if codigo.strip()]
 )
 proyect = proyect.explode("codigo")
-habilil = read_csv("09_habilidades.csv")
-membres = read_csv("10_membresias.csv")
-                
+habilil = read_source("habilidades")
+membres = read_source("membresias")
+
 
 # === Step 2: Create output folder ===
-output_dir = "yamls"
+output_dir = str(args.output_dir or (args.data_root / "yamls"))
 os.makedirs(output_dir, exist_ok=True)
 
 def convert_cr_to_iso(date_cr):
@@ -142,8 +151,8 @@ def make_research_entries(proyect):
             "highlights": [
                 f"**Numero:** {clean_text(row['numProy'])}",
                 f"**Tipo:** {clean_text(row['tipo'])}",
-                f"**Escuela:** {clean_text(row['nombre'])}"    
-            ]        
+                f"**Escuela:** {clean_text(row['nombre'])}"
+            ]
         }
         research_entries.append(entry)
     return research_entries
@@ -161,7 +170,7 @@ def make_experience_entries(experi):
             "summary": clean_text(row["descripcion"])
         }
         experi_entries.append(entry)
-    return experi_entries  
+    return experi_entries
 
 def make_language_entries(idiomas):
     idiom_entries = []
@@ -172,7 +181,7 @@ def make_language_entries(idiomas):
             "bullet": f"{clean_text(row['idioma'])}: {clean_text(row['detalle'])}"
         }
         idiom_entries.append(entry)
-    return idiom_entries  
+    return idiom_entries
 
 def make_interest_entries(areas):
     area_entries = []
@@ -183,7 +192,7 @@ def make_interest_entries(areas):
             "bullet": clean_text(row["area"])
         }
         area_entries.append(entry)
-    return area_entries 
+    return area_entries
 
 def make_rendercv_yaml(id,datos,grados):
     print(clean_text(datos.nombre))
@@ -237,6 +246,10 @@ def make_rendercv_yaml(id,datos,grados):
         sections["Publicaciones"] = public
     if research:
         sections["Proyectos de investigación y extensión"] = research
+    if not sections:
+        sections["Estado del perfil"] = [
+            {"bullet": "Información curricular pendiente de completar."}
+        ]
 
     cv = {
         "name": nombre,

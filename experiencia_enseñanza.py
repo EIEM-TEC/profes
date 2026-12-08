@@ -1,31 +1,21 @@
-import pandas as pd
-from datetime import datetime
+"""Derive teaching-experience figures from current JSON profiles."""
+from datetime import date, datetime
+from cv_data import CVData, ROOT, write_json
 
-def procesar_y_exportar_diferencias(ruta_csv_entrada, ruta_csv_salida):
-    # Leer el CSV
-    df = pd.read_csv(ruta_csv_entrada)
 
-    # Convertir fecha a datetime
-    df['fechaCon'] = pd.to_datetime(df['fechaCon'], format='%d/%m/%Y', errors='coerce')
+def generate():
+    rows=[]
+    for person in CVData().people():
+        d=person['datos']; previous=person['ensenanza_previa']
+        try:years=date.today().year-datetime.strptime(d['fechaCon'],'%d/%m/%Y').year
+        except ValueError:years=None
+        def number(value):
+            try:return float(value)
+            except (ValueError,TypeError):return None
+        private,virtual=number(previous['ensPriv']),number(previous['ensVirt'])
+        rows.append({'codigo':person['codigo'],'añosTEC':years,'añosTotal':years+private if years is not None and private is not None else None,'añosVirtual':virtual})
+    target=ROOT/'outputs/experiencia_enseñanza.json';write_json(target,rows);return target
 
-    # Año actual
-    año_actual = datetime.now().year
 
-    # Calcular diferencia de años
-    df['añosTEC'] = año_actual - df['fechaCon'].dt.year
-
-    # Sumar con ensPriv
-    df['añosTotal'] = df['añosTEC'] + df['ensPriv']
-
-    # Años de enseñanza virtual
-    df['añosVirtual'] = df['ensVirt']
-
-    # Crear nuevo DataFrame con columnas deseadas
-    df_salida = df[['codigo', 'añosTEC', 'añosTotal','añosVirtual']]
-
-    # Guardar a un nuevo CSV
-    df_salida.to_csv(ruta_csv_salida, index=False)
-    
-    print(f"Archivo guardado exitosamente en: {ruta_csv_salida}")
-
-procesar_y_exportar_diferencias('datos.csv', 'experiencia_enseñanza.csv')
+if __name__ == '__main__':
+    print(generate())

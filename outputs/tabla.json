@@ -1,0 +1,585 @@
+{
+  "estado": "salida_previa_regenerable",
+  "registros": [
+    {
+      "codigo": "JAC0",
+      "nombre": "Juan Pablo Arias Cartín",
+      "cedula": "108410275",
+      "correo": "jarias@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "12",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "LAR0",
+      "nombre": "Lisandro Araya Rodriguez",
+      "cedula": "108510999",
+      "correo": "laraya@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "26",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "MBC0",
+      "nombre": "Marvin Bermúdez Chacón",
+      "cedula": "112700623",
+      "correo": "mabermudez@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "8",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "GBG0",
+      "nombre": "Greivin Barahona Guzmán",
+      "cedula": "303450268",
+      "correo": "gbarahona@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "22",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "FBG0",
+      "nombre": "Francisco Bonilla Guido",
+      "cedula": "602670844",
+      "correo": "frbonilla@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "10",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "LCG0",
+      "nombre": "Luis Chévez Gómez",
+      "cedula": "304810199",
+      "correo": "lchevez@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "7",
+      "pub5a": "0",
+      "pro5a": "1"
+    },
+    {
+      "codigo": "LCR0",
+      "nombre": "Luis Felipe Córdoba Ramírez",
+      "cedula": "304600677",
+      "correo": "lfcordoba@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "17",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "REH0",
+      "nombre": "Rodolfo Elizondo Hernandez",
+      "cedula": "302540912",
+      "correo": "relizondo@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "20",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "HEV0",
+      "nombre": "Herson Esquivel Vargas",
+      "cedula": "304100380",
+      "correo": "h.esquivelvargas@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "13",
+      "pub5a": "3",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "OGC0",
+      "nombre": "Osvaldo Guerrero Castro",
+      "cedula": "900970704",
+      "correo": "oguerrero@tec.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "27",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "JGC0",
+      "nombre": "Joshua Guzmán Conejo",
+      "cedula": "112490161",
+      "correo": "joguzman@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "11",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "JGF0",
+      "nombre": "Juan Luis Guerrero Fernández",
+      "cedula": "701690203",
+      "correo": "jguerrero@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "16",
+      "pub5a": "3",
+      "pro5a": "2"
+    },
+    {
+      "codigo": "LGG0",
+      "nombre": "Luis Gómez Gutierrez",
+      "cedula": "900840033",
+      "correo": "lugomez@itcr.a.cr",
+      "grado": "Maestría",
+      "expUniv": "11",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "GGR0",
+      "nombre": "Gustavo Gomez Ramirez",
+      "cedula": "109510837",
+      "correo": "ggomez@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "20",
+      "pub5a": "19",
+      "pro5a": "3"
+    },
+    {
+      "codigo": "AGZ0",
+      "nombre": "Alberto Garro Zavaleta",
+      "cedula": "303510976",
+      "correo": "jagarro@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "24",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "MJC0",
+      "nombre": "Maximino Jimenez Ceciliano",
+      "cedula": "304710204",
+      "correo": "maxjimenez@itcr.ac.cr",
+      "grado": "Bachillerato",
+      "expUniv": "4",
+      "pub5a": "0",
+      "pro5a": "1"
+    },
+    {
+      "codigo": "VJH0",
+      "nombre": "Víctor Julio Hernández",
+      "cedula": "106840849",
+      "correo": "vhernandezg@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "20",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "HJQ0",
+      "nombre": "Herberth Jackson Quirós",
+      "cedula": "107510938",
+      "correo": "hjackson@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "27",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "MMC0",
+      "nombre": "Manuel Francisco Mata Coto",
+      "cedula": "303300268",
+      "correo": "mfmata@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "23",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "LMC0",
+      "nombre": "Luis Carlos Muñoz Chacón",
+      "cedula": "109650092",
+      "correo": "lmunoz@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "1",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "SMC0",
+      "nombre": "Suzanne Melara Cruz",
+      "cedula": "800940244",
+      "correo": "smelara@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "8",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "RMC0",
+      "nombre": "Rosa Matarrita Chaves",
+      "cedula": "112660457",
+      "correo": "rmmatarrita@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "21",
+      "pub5a": "2",
+      "pro5a": "1"
+    },
+    {
+      "codigo": "FMG0",
+      "nombre": "Frank Marín Guillén",
+      "cedula": "113590776",
+      "correo": "fmarin@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "8",
+      "pub5a": "1",
+      "pro5a": "1"
+    },
+    {
+      "codigo": "JMH0",
+      "nombre": "Julio Andrés Morera Hidalgo",
+      "cedula": "206190127",
+      "correo": "jmorera@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "11",
+      "pub5a": "0",
+      "pro5a": "1"
+    },
+    {
+      "codigo": "JMJ0",
+      "nombre": "Juan José Montero Jimenez",
+      "cedula": "304270545",
+      "correo": "juan.montero@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "12",
+      "pub5a": "5",
+      "pro5a": "7"
+    },
+    {
+      "codigo": "GMJ0",
+      "nombre": "Gonzalo Mora Jiménez",
+      "cedula": "109900277",
+      "correo": "gonmora@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "2",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "SMO0",
+      "nombre": "Sebastián Mata Ortega",
+      "cedula": "304270273",
+      "correo": "semata@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "9",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "OMR0",
+      "nombre": "Oscar Monge Ruiz",
+      "cedula": "303100709",
+      "correo": "omonge@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "10",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "LMS0",
+      "nombre": "Luis Diego Murillo Soto",
+      "cedula": "109320672",
+      "correo": "lmurillo@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "22",
+      "pub5a": "13",
+      "pro5a": "5"
+    },
+    {
+      "codigo": "COZ0",
+      "nombre": "Carlos Otárola Zúñiga",
+      "cedula": "111390411",
+      "correo": "cotarola@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "14",
+      "pub5a": "3",
+      "pro5a": "1"
+    },
+    {
+      "codigo": "CPS0",
+      "nombre": "Carlos Piedra Santamaria",
+      "cedula": "107440813",
+      "correo": "cpiedra@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "12",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "JPS0",
+      "nombre": "Juan Francisco Piedra Segura",
+      "cedula": "303960968",
+      "correo": "jpiedra@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "16",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "JRG0",
+      "nombre": "Julio César Rojas Gómez",
+      "cedula": "303880751",
+      "correo": "jrojas@itcr.ac.cr",
+      "grado": "Licenciatura",
+      "expUniv": "10",
+      "pub5a": "0",
+      "pro5a": "2"
+    },
+    {
+      "codigo": "JRH0",
+      "nombre": "Juan José Rojas Hernández",
+      "cedula": "303910836",
+      "correo": "juan.rojas@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "11",
+      "pub5a": "6",
+      "pro5a": "7"
+    },
+    {
+      "codigo": "GRN0",
+      "nombre": "Gustavo Richmond Navarro",
+      "cedula": "206030533",
+      "correo": "grichmond@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "16",
+      "pub5a": "5",
+      "pro5a": "4"
+    },
+    {
+      "codigo": "LSM0",
+      "nombre": "Laura Salas Moya",
+      "cedula": "108550529",
+      "correo": "lausalas@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "8",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "NUS0",
+      "nombre": "Noel Jacob Ureña Sandí",
+      "cedula": "112270361",
+      "correo": "nurena@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "8",
+      "pub5a": "0",
+      "pro5a": "2"
+    },
+    {
+      "codigo": "IVG0",
+      "nombre": "Ignacio del Valle Granados",
+      "cedula": "107880137",
+      "correo": "idelvalle@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "20",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "NVP0",
+      "nombre": "Nicolás Vaquerano Pineda",
+      "cedula": "108800606",
+      "correo": "nvaquerano@itcr.ac.cr",
+      "grado": "Maestría",
+      "expUniv": "13",
+      "pub5a": "0",
+      "pro5a": "0"
+    },
+    {
+      "codigo": "CVS0",
+      "nombre": "Christopher Vega Sánchez",
+      "cedula": "112690215",
+      "correo": "cvega@itcr.ac.cr",
+      "grado": "Doctorado",
+      "expUniv": "16",
+      "pub5a": "5",
+      "pro5a": "3"
+    },
+    {
+      "codigo": "ECV0",
+      "nombre": "Erick Chinchilla Vargas",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "SFM0",
+      "nombre": "Sofía Jimenez Monge",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "BMC0",
+      "nombre": "Bryan Mesen Campos",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "DMH0",
+      "nombre": "Diana Morales Hidalgo",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "NRQ0",
+      "nombre": "Natalia Rojas Quesada",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "MSQ0",
+      "nombre": "Marilyn Solano Quesada",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "AAV0",
+      "nombre": "Alejandro Arroyo Valle",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "ALL0",
+      "nombre": "Ana Laura Loría",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "AAG0",
+      "nombre": "Andrés Arguello Guillén",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "AVH0",
+      "nombre": "Anyelo Vargas Hernández",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "CMM0",
+      "nombre": "Carlos Montoya Marín",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "DGR0",
+      "nombre": "Diego Gómez Rivera",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "EMP0",
+      "nombre": "Emmanuel Muñoz Peña",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "JBC0",
+      "nombre": "Jenifer Brenes Casasola",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "JOS0",
+      "nombre": "Jose Miguel Ocampo Solano",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "LAC0",
+      "nombre": "Luis Diego Araya Campos",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "MJA0",
+      "nombre": "María Jesús Amador Orozco",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    },
+    {
+      "codigo": "SMG0",
+      "nombre": "Sofia Madrigal Gamboa",
+      "cedula": "",
+      "correo": "",
+      "grado": "",
+      "expUniv": "",
+      "pub5a": "",
+      "pro5a": ""
+    }
+  ]
+}

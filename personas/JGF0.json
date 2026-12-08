@@ -1,0 +1,163 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "JGF0",
+  "datos": {
+    "nombre": "Juan Luis Guerrero Fernández",
+    "cedula": "701690203",
+    "titulo": "Ph.D.",
+    "telefono": "25509354",
+    "correo": "jguerrero@itcr.ac.cr",
+    "oficina": "10",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-4652-3005",
+    "tipoNom": "Propiedad",
+    "fechaCon": "09/02/2009",
+    "colegio": "CFIA",
+    "idCol": " IMI-19676",
+    "incCol": "10/12/2008"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2008"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería en Ciencias en Mecatrónica",
+      "institucion": "University of Applied Sciences",
+      "pais": "Alemania",
+      "año": "2015"
+    },
+    {
+      "grado": "Doctorado",
+      "campo": "Sistemas de control",
+      "institucion": "Universidad de Sherffield",
+      "pais": "Inglaterra",
+      "año": "2023"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Integración de Sistemas Electromecánicos"
+    },
+    {
+      "area": "Sistemas de control"
+    },
+    {
+      "area": "Energía Oceánica"
+    }
+  ],
+  "cursos": [
+    {
+      "codCurso": "MI2106",
+      "curso": "Estática"
+    },
+    {
+      "codCurso": "MI2101",
+      "curso": "Dibujo Técnico"
+    },
+    {
+      "codCurso": "MI2205",
+      "curso": "Electricidad I"
+    },
+    {
+      "codCurso": "MI2202",
+      "curso": "Laboratorio de Electricidad I"
+    },
+    {
+      "codCurso": "MI6255",
+      "curso": "Sistemas de Control Automático"
+    },
+    {
+      "codCurso": "EL4419",
+      "curso": "Análisis y Control de Sistemas lineales"
+    },
+    {
+      "codCurso": "IF3502",
+      "curso": "Instrumentación I"
+    }
+  ],
+  "publicaciones": [
+    {
+      "titulo": "Efficiency-aware nonlinear model-predictive control with real-time iteration scheme for wave energy converters",
+      "revista": "International Journal of Control",
+      "tipo": "journal-article",
+      "autores": [
+        "Juan L. Guerrero-Fernandez",
+        "Oscar J. González-Villarreal",
+        "John Anthony Rossiter"
+      ],
+      "año": "2022",
+      "mes": "5",
+      "dia": "26",
+      "doi": "10.1080/00207179.2022.2078424",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Nonlinear Model Predictive Control Based on Real-Time Iteration Scheme for Wave Energy Converters Using WEC-Sim",
+      "revista": "Volume 8: Ocean Renewable Energy",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Juan Luis Guerrero-Fernández",
+        "Nathan Michael Tom",
+        "John Anthony Rossiter"
+      ],
+      "año": "2022",
+      "mes": "6",
+      "dia": "5",
+      "doi": "10.1115/OMAE2022-80972",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Model Predictive Control for Wave Energy Converters: A Moving Window Blocking Approach",
+      "revista": "IFAC-PapersOnLine",
+      "tipo": "journal-article",
+      "autores": [
+        "Juan Guerrero-Fernández",
+        "Oscar J. González-Villarreal",
+        "John Anthony Rossiter",
+        "Bryn Jones"
+      ],
+      "año": "2020",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1016/j.ifacol.2020.12.1960",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/01/2017"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "2",
+      "licTotal": "2",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

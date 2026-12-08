@@ -1,0 +1,352 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "JRH0",
+  "datos": {
+    "nombre": "Juan José Rojas Hernández",
+    "cedula": "303910836",
+    "titulo": "Dr.-Ing.",
+    "telefono": "88581419",
+    "correo": "juan.rojas@itcr.ac.cr",
+    "oficina": "31",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-3261-5005",
+    "tipoNom": "Propiedad",
+    "fechaCon": "03/02/2014",
+    "colegio": "CFIA",
+    "idCol": "IMI-20349",
+    "incCol": "14/05/2009"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2008"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería en Electrónica con énfasis en microsistemas",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2016"
+    },
+    {
+      "grado": "Doctorado",
+      "campo": "Ciencia aplicada a la integración de sistemas",
+      "institucion": "Instituto Tecnológico de Kyushu",
+      "pais": "Japón",
+      "año": "2020"
+    },
+    {
+      "grado": "Especialización",
+      "campo": "Ciencia de los datos",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2023"
+    }
+  ],
+  "experiencia_industria": [
+    {
+      "empresa": "Hotel Crown Plaza",
+      "puesto": "Gerente de Mantenimiento",
+      "inicio": "01/02/2013",
+      "fin": "01/06/2013",
+      "descripcion": "Administración de inversiones y mantenimiento"
+    },
+    {
+      "empresa": "Corporación Musmanni",
+      "puesto": "Ingeniero de Proyectos",
+      "inicio": "01/04/2012",
+      "fin": "01/12/2012",
+      "descripcion": "Remodelación de edificios y coordinación de permisos"
+    },
+    {
+      "empresa": "Walmart México y Centroamérica",
+      "puesto": "Coordinador de instalaciones electromecánicas",
+      "inicio": "01/12/2008",
+      "fin": "01/03/2012",
+      "descripcion": "Coordinación de instalaciones electromecánicas en proyectos de construcción"
+    }
+  ],
+  "idiomas": [
+    {
+      "idioma": "Inglés",
+      "detalle": "C1 (OTE) "
+    }
+  ],
+  "areas_interes": [
+    {
+      "area": "Sistemas de potencia para pequeños satélites"
+    },
+    {
+      "area": "Sistemas ciberfísicos a la medida orientados a necesidades específicas de usuarios o comunidades"
+    },
+    {
+      "area": "Sistemas de instrumentación hechos a la medida"
+    },
+    {
+      "area": "Caracterizadores de baterías"
+    }
+  ],
+  "cursos": [
+    {
+      "codCurso": "MI2205",
+      "curso": "Electricidad I"
+    },
+    {
+      "codCurso": "MI2202",
+      "curso": "Laboratorio de Electricidad I "
+    },
+    {
+      "codCurso": "MI4210",
+      "curso": "Laboratorio de Control Eléctrico"
+    },
+    {
+      "codCurso": "IF3502",
+      "curso": "Instrumentación I"
+    },
+    {
+      "codCurso": "IF3503",
+      "curso": "Instrumentación II"
+    }
+  ],
+  "publicaciones": [
+    {
+      "titulo": "Diseño de un sistema embebido para el control  y regulación del proceso dinámico de carga y descarga de celdas electroquímicas y su posterior validación para satélites CubeSat 1U.",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Kevin Gómez-Villagra",
+        "Juan José Rojas-Hernandez"
+      ],
+      "año": "2024",
+      "mes": "6",
+      "dia": "28",
+      "doi": "10.18845/tm.v37i3.6833",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Desarrollo y prueba de un sistema para sensar de manera remota la velocidad del viento",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Nestor Martínez-Soto",
+        "Juan J. Rojas",
+        "Gustavo Richmond-Navarro"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "1",
+      "doi": "10.18845/tm.v35i7.6331",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Evolución vertical de la intensidad de turbulencia del viento en terreno complejo con obstáculos",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Raziel Farid Sanabria-Sandí",
+        "Luis Enrique Castro-Rodríguez",
+        "Juan J. Rojas",
+        "Williams R. Calderón-Muñoz"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "1",
+      "doi": "10.18845/tm.v35i7.6332",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Integración de un sistema de almacenamiento de energía en un parque eólico, estudio de caso",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Jorge David Araya Rodríguez",
+        "Juan J. Rojas",
+        "Gustavo Richmond-Navarro"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "1",
+      "doi": "10.18845/tm.v35i7.6333",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Diseño y desarrollo de una plataforma microfluídica con electrodos interdigitados para espectroscopía por impedancia eléctrica",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "José Miguel Barboza-Retana",
+        "Cristopher Vega Sánchez",
+        "Juan J. Rojas",
+        "Steven Quiel Hidalgo",
+        "Sofía Madrigal Gamboa",
+        "Paola Vega Castillo",
+        "Renato Rimolo Donadio"
+      ],
+      "año": "2021",
+      "mes": "12",
+      "dia": "15",
+      "doi": "10.18845/tm.v35i1.5389",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "A Lean Satellite Electrical Power System with Direct Energy Transfer and Bus Voltage Regulation Based on a Bi-Directional Buck Converter",
+      "revista": "Aerospace",
+      "tipo": "journal-article",
+      "autores": [
+        "Juan J. Rojas",
+        "Yamauchi Takashi",
+        "Mengu Cho"
+      ],
+      "año": "2020",
+      "mes": "7",
+      "dia": "5",
+      "doi": "10.3390/aerospace7070094",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Design, Implementation, and Operation of a Small Satellite Mission to Explore the Space Weather Effects in LEO",
+      "revista": "Aerospace",
+      "tipo": "journal-article",
+      "autores": [
+        "Isai Fajardo",
+        "Aleksander Lidtke",
+        "Sidi Bendoukha",
+        "Jesus Gonzalez-Llorente",
+        "Rafael Rodríguez",
+        "Rigoberto Morales",
+        "Dmytro Faizullin",
+        "Misuzu Matsuoka",
+        "Naoya Urakami",
+        "Ryo Kawauchi",
+        "Masayuki Miyazaki",
+        "Naofumi Yamagata",
+        "Ken Hatanaka",
+        "Farhan Abdullah",
+        "Juan Rojas",
+        "Mohamed Keshk",
+        "Kiruki Cosmas",
+        "Tuguldur Ulambayar",
+        "Premkumar Saganti",
+        "Doug Holland",
+        "Tsvetan Dachev",
+        "Sean Tuttle",
+        "Roger Dudziak",
+        "Kei-ichi Okuyama"
+      ],
+      "año": "2019",
+      "mes": "9",
+      "dia": "27",
+      "doi": "10.3390/aerospace6100108",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "03/02/2014"
+    },
+    {
+      "categoria": "Medio Profesor Adjunto",
+      "fecha": "01/17/2016"
+    },
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "25/10/2019"
+    },
+    {
+      "categoria": "Intermedio Profesor Asociado",
+      "fecha": "02/11/2021"
+    },
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "02/02/2022"
+    },
+    {
+      "categoria": "Intermedio Profesor Catedrático",
+      "fecha": "03/03/2025"
+    }
+  ],
+  "habilidades": [
+    {
+      "habilidad": "Matlab"
+    }
+  ],
+  "membresias": [
+    {
+      "abreviación": "IEEE",
+      "nombre": " Aerospace and Electronic Systems Society",
+      "codigo_membresia": ""
+    },
+    {
+      "abreviación": "IAF",
+      "nombre": " International Astronautical Federation",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [
+    {
+      "titulo": "A Digitally Controlled Bi-Directional DC-DC Converter for Nanosatellite Power Systems",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Development of a charger/discharger system for electrochemical cell screening and testing",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Proposal for a Modular Electrical Power System for Nanosatellites",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Jaguar Monitoring Store-and-Forward Satellite: JaguarSAT",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Proposal for a Modular Electrical Power System For Nanosatellites",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Testing and operations of a store and forward CubeSat for environmental monitoring of Costa Rica",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Project Irazú: Advances of a store &amp; forward CubeSat mission for environmental monitoring in Costa Rica",
+      "motivo": "sin_coincidencia"
+    }
+  ],
+  "financiamiento": [
+    {
+      "conicitActual": "0",
+      "conicitTotal": "0",
+      "agenciasActual": "0",
+      "agenciasTotal": "0",
+      "contratosActual": "0",
+      "contratosTotal": "0",
+      "otrosActual": "0",
+      "otrosTotal": "0"
+    }
+  ],
+  "supervision_tfg": [
+    {
+      "licReciente": "6",
+      "licTotal": "15",
+      "licDesarrollo": "1",
+      "mscReciente": "2",
+      "mscTotal": "3",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "0",
+    "ensVirt": "5"
+  }
+}

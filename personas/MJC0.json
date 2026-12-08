@@ -1,0 +1,67 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "MJC0",
+  "datos": {
+    "nombre": "Maximino Jiménez Ceciliano",
+    "cedula": "304710204",
+    "titulo": "Lic.",
+    "telefono": "87849096",
+    "correo": "maxjimenez@itcr.ac.cr",
+    "oficina": "2",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0001-7222-99615",
+    "tipoNom": "Contratado por tiempo definido",
+    "fechaCon": "08/02/2021",
+    "colegio": "CFIA",
+    "idCol": "IMI-35573",
+    "incCol": "04/03/2021"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2018"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Simulación y construcción de rotores eólicos para áreas de bajo potencial eólico"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "08/02/2021"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "3",
+      "licTotal": "0",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

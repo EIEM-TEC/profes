@@ -8,5 +8,8 @@ Faculty records, CV generation, and teaching-coverage evidence.
   from this checkout. The contract names known exceptions.
 - Preserve existing local data edits. Treat person-level evidence as restricted
   until its permitted audience is established; public CV exports are deliberate.
-- Keep data and generated CVs in their current homes. Do not reorganize files or
-  update historical curricular baselines as part of routine CV work.
+- Current CV sources are JSON: personas.json, personas/*.json and proyectos.json.
+  Current teaching agreements live in the single asignaciones_docentes.json.
+  Do not restore retired CSV masters or import legacy JSON over current profiles.
+- Keep generated CVs/YAML in CVs/ and yamls/. Historical curriculum and manual
+  classification CSVs retain their separate ownership and baselines.

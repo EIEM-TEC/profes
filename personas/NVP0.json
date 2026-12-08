@@ -1,0 +1,97 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "NVP0",
+  "datos": {
+    "nombre": "Nicolás Vaquerano Pineda",
+    "cedula": "108800606",
+    "titulo": "M.Sc.",
+    "telefono": "25509350",
+    "correo": "nvaquerano@itcr.ac.cr",
+    "oficina": "14",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/01/2012",
+    "colegio": "CFIA-CIEMI",
+    "idCol": "IE-14137",
+    "incCol": "27/03/2003"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería Eléctrica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2003"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería Eléctrica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2004"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería Electrónica",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2018"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Electrónica de potencia"
+    },
+    {
+      "area": "Aplicaciones con tretodos"
+    },
+    {
+      "area": "Diseño de RF"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/10/2015"
+    },
+    {
+      "categoria": "Intermedio Profesor Asociado",
+      "fecha": "01/11/2019"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "CIEMI",
+      "nombre": " Colegio de Ingenieros Electricistas Mecánicos e Industriales",
+      "codigo_membresia": "IE-14137"
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "10",
+      "licTotal": "0",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "1",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

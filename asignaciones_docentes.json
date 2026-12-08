@@ -1,0 +1,61 @@
+{
+  "periodo": "2027-I",
+  "estado": "en_definicion",
+  "actualizado": "2026-12-07",
+  "asignaciones": {
+    "EE0108": [
+      "Alberto Garro Zavaleta",
+      "Laura Salas Moya",
+      "Natalia Rojas Quesada"
+    ],
+    "EE0305": [
+      "Alejandro Arroyo Valle",
+      "Ana Laura Loría",
+      "Juan Luis Guerrero Fernández",
+      "Luis Diego Murillo Soto"
+    ],
+    "EE0107": [
+      "Julio César Rojas Gómez",
+      "Greivin Barahona Guzmán",
+      "Christopher Vega Sánchez",
+      "Noel Jacob Ureña Sandí",
+      "Luis Felipe Córdoba Ramírez"
+    ],
+    "EE0207": [
+      "Julio Andrés Morera Hidalgo",
+      "Laura Salas Moya",
+      "Luis Felipe Córdoba Ramírez",
+      "Christopher Vega Sánchez"
+    ],
+    "EE0405": [
+      "Alejandro Arroyo Valle",
+      "Ana Laura Loría",
+      "Juan Luis Guerrero Fernández",
+      "Luis Diego Murillo Soto"
+    ],
+    "EE0303": [
+      "Lisandro Araya Rodriguez",
+      "Erick Chinchilla Vargas"
+    ],
+    "EE0304": [
+      "Osvaldo Guerrero Castro",
+      "Carlos Piedra Santamaria",
+      "Sofía Jimenez Monge",
+      "Diana Morales Hidalgo"
+    ],
+    "EE0307": [
+      "Juan José Montero Jiménez",
+      "Gustavo Richmond Navarro"
+    ],
+    "EE0407": [
+      "Ignacio del Valle Granados"
+    ],
+    "EE0503": [
+      "Nicolás Vaquerano Pineda"
+    ],
+    "EE0504": [
+      "Juan Luis Guerrero Fernández",
+      "Erick Chinchilla Vargas"
+    ]
+  }
+}

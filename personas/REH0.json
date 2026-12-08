@@ -1,0 +1,90 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "REH0",
+  "datos": {
+    "nombre": "Rodolfo Elizondo Hernandez",
+    "cedula": "302540912",
+    "titulo": "M.Sc.",
+    "telefono": "25509346",
+    "correo": "relizondo@itcr.ac.cr",
+    "oficina": "9",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "19/07/2004",
+    "colegio": "CITEC",
+    "idCol": "IMI-5513",
+    "incCol": "01/06/1990"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1990"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1998"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Administración de Ingeniería Electromecánica con Enfasis en Administración de Energía",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2017"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Uso de refrigerantes naturales en sistemas de refrigeración y climatización"
+    },
+    {
+      "area": "uso de refrigerantes sintéticos en sistemas de refrigeración y aire acondicionado"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "19/07/2004"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "CTN 56",
+      "nombre": "Comite Tecnico Nacional de Refrigeración",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "14",
+      "licTotal": "45",
+      "licDesarrollo": "3",
+      "mscReciente": "6",
+      "mscTotal": "17",
+      "mscDesarrollo": "1",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

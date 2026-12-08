@@ -1,0 +1,354 @@
+{
+  "estado": "historico_no_autoritativo",
+  "origen": "experiencia_enseñanza.csv",
+  "registros": [
+    {
+      "codigo": "JRH0",
+      "añosTEC": "11.0",
+      "añosTotal": "11.0",
+      "añosVirtual": "5.0"
+    },
+    {
+      "codigo": "HEV0",
+      "añosTEC": "13.0",
+      "añosTotal": "18.0",
+      "añosVirtual": "4.0"
+    },
+    {
+      "codigo": "LCR0",
+      "añosTEC": "18.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "CVS0",
+      "añosTEC": "16.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "NUS0",
+      "añosTEC": "9.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JGF0",
+      "añosTEC": "16.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "HJQ0",
+      "añosTEC": "27.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "COZ0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "VJH0",
+      "añosTEC": "20.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "LGG0",
+      "añosTEC": "11.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "AGZ0",
+      "añosTEC": "24.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "OGC0",
+      "añosTEC": "27.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "LMS0",
+      "añosTEC": "23.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "SMO0",
+      "añosTEC": "9.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "CPS0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "FBG0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "GBG0",
+      "añosTEC": "22.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "GGR0",
+      "añosTEC": "20.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "GRN0",
+      "añosTEC": "16.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "IVG0",
+      "añosTEC": "125.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JGC0",
+      "añosTEC": "11.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JMJ0",
+      "añosTEC": "12.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JAC0",
+      "añosTEC": "12.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JMH0",
+      "añosTEC": "12.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JRG0",
+      "añosTEC": "10.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "LSM0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "LAR0",
+      "añosTEC": "26.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "MMC0",
+      "añosTEC": "23.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "NVP0",
+      "añosTEC": "13.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "OMR0",
+      "añosTEC": "11.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "REH0",
+      "añosTEC": "21.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "FMG0",
+      "añosTEC": "9.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "LCG0",
+      "añosTEC": "7.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "MJC0",
+      "añosTEC": "125.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "MBC0",
+      "añosTEC": "8.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JPS0",
+      "añosTEC": "16.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "SMC0",
+      "añosTEC": "8.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "GMJ0",
+      "añosTEC": "2.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "LMC0",
+      "añosTEC": "1.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "RMC0",
+      "añosTEC": "21.0",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "ECV0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "SFM0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "BMC0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "DMH0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "NRQ0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "MSQ0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "AAV0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "ALL0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "AAG0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "AVH0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "CMM0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "DGR0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "EMP0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JBC0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "JOS0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "LAC0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "MJA0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    },
+    {
+      "codigo": "SMG0",
+      "añosTEC": "",
+      "añosTotal": "",
+      "añosVirtual": ""
+    }
+  ]
+}

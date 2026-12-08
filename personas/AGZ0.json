@@ -1,0 +1,78 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "AGZ0",
+  "datos": {
+    "nombre": "Alberto Garro Zavaleta",
+    "cedula": "303510976",
+    "titulo": "Lic.",
+    "telefono": "25509576",
+    "correo": "jagarro@itcr.ac.cr",
+    "oficina": "12",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "05/02/2001",
+    "colegio": "CFIA",
+    "idCol": "IMI-10733",
+    "incCol": "26/04/2001"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2001"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2002"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Sistemas térmicos"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2001"
+    },
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/01/2004"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "12",
+      "licTotal": "80",
+      "licDesarrollo": "1",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

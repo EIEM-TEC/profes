@@ -1,0 +1,89 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "SMO0",
+  "datos": {
+    "nombre": "Sebastián Mata Ortega",
+    "cedula": "304270273",
+    "titulo": "Mag.",
+    "telefono": "25509343",
+    "correo": "semata@itcr.ac.cr",
+    "oficina": "26",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0003-3437-656X",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/02/2016",
+    "colegio": "CFIA",
+    "idCol": "IMI-22743",
+    "incCol": "28/04/2011"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2011"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2017"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Movilidad eléctrica"
+    },
+    {
+      "area": "Sistemas de transporte autónomo "
+    },
+    {
+      "area": "Administración de Energía"
+    },
+    {
+      "area": "Energías renovables"
+    },
+    {
+      "area": "Sistemas de climatización y ventilación para acondicionamiento de espacios críticos"
+    },
+    {
+      "area": "Monitoreo de la condición en tiempo real para análisis de fallas en equipos Electromecánicos"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/02/2016"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "4",
+      "licTotal": "23",
+      "licDesarrollo": "0",
+      "mscReciente": "4",
+      "mscTotal": "7",
+      "mscDesarrollo": "1",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "VJH0",
+  "datos": {
+    "nombre": "Víctor Julio Hernández",
+    "cedula": "106840849",
+    "titulo": "M.Sc.",
+    "telefono": "25509348",
+    "correo": "vhernandezg@itcr.ac.cr",
+    "oficina": "11",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0009-0006-2841-7360",
+    "tipoNom": "Propiedad",
+    "fechaCon": "17/01/2005",
+    "colegio": "CFIA",
+    "idCol": "IM-7192",
+    "incCol": "04/08/2025"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería Mecánica Aeronáutica",
+      "institucion": "KIIGA",
+      "pais": "Rusia",
+      "año": "1992"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ciencia de la Ingeniería",
+      "institucion": "KIIGA",
+      "pais": "Rusia",
+      "año": "1992"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Área Aeronaútica"
+    }
+  ],
+  "cursos": [
+    {
+      "codCurso": "MI3119",
+      "curso": "Laboratorio de Turbomáquinas"
+    },
+    {
+      "codCurso": "MI3138",
+      "curso": "Máquinas y Equipos"
+    },
+    {
+      "codCurso": "MI2101",
+      "curso": "Dibujo Técnico"
+    },
+    {
+      "codCurso": "MI3124",
+      "curso": "Dibujo Industrial"
+    },
+    {
+      "codCurso": "ID2301",
+      "curso": "Principios Estructurales"
+    },
+    {
+      "codCurso": "MI3115",
+      "curso": "Resistencia de Materiales"
+    }
+  ],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2005"
+    },
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/01/2009"
+    },
+    {
+      "categoria": "Intermedio Profesor Asociado",
+      "fecha": "01/01/2015"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "",
+      "nombre": "Comisión Paritaria Aeroespacial",
+      "codigo_membresia": ""
+    },
+    {
+      "abreviación": "",
+      "nombre": "Presidente Comité Técnico Nacional de DT",
+      "codigo_membresia": ""
+    },
+    {
+      "abreviación": "",
+      "nombre": "Vicepresidente Comité Técnico Nacional Aeroespacial",
+      "codigo_membresia": ""
+    },
+    {
+      "abreviación": "",
+      "nombre": "Representante de la Academia ante la JD del Costa Rica Aerospace Cluster",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "1",
+      "licTotal": "10",
+      "licDesarrollo": "0",
+      "mscReciente": "1",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

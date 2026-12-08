@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proyectos compartidos: una sola definición",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "schemas/proyectos.schema.json"
+    },
+    "version": {
+      "const": 1
+    },
+    "proyectos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "participantes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}[0-9]$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "numProy": {
+            "type": "string"
+          },
+          "proyecto": {
+            "type": "string"
+          },
+          "inicio": {
+            "type": "string"
+          },
+          "fin": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "nombre": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "participantes",
+          "numProy",
+          "proyecto",
+          "inicio",
+          "fin",
+          "tipo",
+          "nombre"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "$schema",
+    "version",
+    "proyectos"
+  ],
+  "additionalProperties": false
+}

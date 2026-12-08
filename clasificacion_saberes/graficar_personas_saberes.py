@@ -23,7 +23,7 @@ OUTPUT_DIR = BASE_DIR / "output"
 
 DEFAULT_SABERES_CSV = OUTPUT_DIR / "personas_saberes.csv"
 DEFAULT_CURSOS_CSV = OUTPUT_DIR / "personas_cursos.csv"
-DEFAULT_PERSONAS_CSV = ROOT_DIR / "00_datos.csv"
+DEFAULT_PERSONAS_CSV = ROOT_DIR / "personas.json"
 DEFAULT_PLAN_CSV = BASE_DIR / "data" / "plan_de_estudios.csv"
 DEFAULT_PDF = OUTPUT_DIR / "personas_saberes_graficos.pdf"
 UNASSIGNED_COURSE_EXCEPTIONS = {"CYD0106", "AUT0205", "CYD0206"}
@@ -57,6 +57,11 @@ def wrap_label(value: object, width: int = 48) -> str:
 
 
 def read_csv(path: Path) -> pd.DataFrame:
+    if Path(path).name == "personas.json":
+        import sys
+        sys.path.insert(0, str(Path(path).resolve().parent))
+        from cv_data import read_table
+        return read_table("datos", Path(path).resolve().parent)
     if not path.exists():
         raise FileNotFoundError(f"CSV not found: {path}")
     return pd.read_csv(path).fillna("")

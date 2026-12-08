@@ -1,0 +1,94 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "SMC0",
+  "datos": {
+    "nombre": "Suzanne Melara Cruz",
+    "cedula": "800940244",
+    "titulo": "Lic.",
+    "telefono": "25509354",
+    "correo": "smelara@itcr.ac.cr",
+    "oficina": "2",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Contratada por tiempo definido",
+    "fechaCon": "01/01/2017",
+    "colegio": "CFIA",
+    "idCol": "IMI-10989",
+    "incCol": "28/08/2002"
+  },
+  "grados": [
+    {
+      "grado": "Técnico",
+      "campo": "Electricidad",
+      "institucion": "ITH",
+      "pais": "Honduras",
+      "año": "1993"
+    },
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1999"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2002"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Administración de Empresas",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2007"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Instalaciones eléctricas de potencia"
+    },
+    {
+      "area": "Energías renovables"
+    },
+    {
+      "area": "Ahorro energético"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2017"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "12",
+      "licTotal": "14",
+      "licDesarrollo": "1",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

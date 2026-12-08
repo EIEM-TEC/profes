@@ -7,3 +7,6 @@ pybliometrics
 pypdf
 matplotlib
 reportlab
+jsonschema>=4.18,<5
+PyMuPDF
+Pillow

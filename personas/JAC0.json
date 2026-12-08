@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "JAC0",
+  "datos": {
+    "nombre": "Juan Pablo Arias Cartín",
+    "cedula": "108410275",
+    "titulo": "M.Sc.",
+    "telefono": "25509343",
+    "correo": "jarias@itcr.ac.cr",
+    "oficina": "26",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/01/2013",
+    "colegio": "CFIA",
+    "idCol": "IMI-8908",
+    "incCol": ""
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería Electromecánica",
+      "institucion": "Universidad Internacional de las Americas",
+      "pais": "Costa Rica",
+      "año": "1900"
+    },
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1900"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1900"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Sistemas Modernos en Manufactura",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1900"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Diseño de instalaciones electromecánicas"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2013"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

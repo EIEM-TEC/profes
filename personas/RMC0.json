@@ -1,0 +1,125 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "RMC0",
+  "datos": {
+    "nombre": "Rosa Matarrita Chaves",
+    "cedula": "112660457",
+    "titulo": "M.Sc.",
+    "telefono": "87226648",
+    "correo": "rmmatarrita@itcr.ac.cr",
+    "oficina": "2",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-6309-8733",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/01/2004",
+    "colegio": "CFIA",
+    "idCol": "IMI-19681",
+    "incCol": "10/12/2008"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2008"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2013"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Gestión de proyectos"
+    },
+    {
+      "area": "Gestión de Innovación"
+    },
+    {
+      "area": "Industria 4.0"
+    },
+    {
+      "area": "Minería de datos"
+    },
+    {
+      "area": "Design Thinking"
+    },
+    {
+      "area": "Liderazgo Colaborativo"
+    },
+    {
+      "area": "Energías renovables"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [
+    {
+      "titulo": "Estimación de la rentabilidad de una turbina eólica comercial de pequeña escala en Costa Rica",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Rosa Matarrita-Chaves",
+        "Gustavo Richmond-Navarro",
+        "Gustavo Murillo-Zumbado",
+        "Maximino Jiménez-Ceciliano"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "1",
+      "doi": "10.18845/tm.v35i7.6329",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "A Comprehensive Deep Learning Pipeline for Arrhythmia Multi-Classification with Electrocardiography Data",
+      "revista": "",
+      "tipo": "posted-content",
+      "autores": [
+        "Fabricio Quirós-Corella",
+        "Randall Loaiza",
+        "Rosa Matarrita",
+        "Esteban Meneses"
+      ],
+      "año": "2024",
+      "mes": "11",
+      "dia": "13",
+      "doi": "10.21203/rs.3.rs-5441195/v1",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2025"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "3",
+      "licTotal": "3",
+      "licDesarrollo": "2",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

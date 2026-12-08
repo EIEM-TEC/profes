@@ -1,3 +1,4 @@
+from cv_data import CVData, ROOT
 import csv
 import requests
 import time
@@ -165,78 +166,44 @@ def search_crossref_by_title(title, max_results=3, threshold=85, log_discards=No
 
     return {}
 
-def procesar_orcid_desde_csv(input_csv="00_datos.csv", output_csv="06_publicaciones.csv"):
-    with open(input_csv, newline="", encoding="utf-8") as csvfile:
-        reader = csv.DictReader(csvfile)
-        publicaciones = []
-        descartados = []
-        seen_keys = set()
-
-        for row in reader:
-            print(row["nombre"])
-            codigo = row["codigo"]
-            orcid = row["orcid"]
-            if orcid == "00" or not orcid.strip():
-                print("⚠️ ORCID no válido, se omite.")
-                continue
-            print(f"🔍 Procesando ORCID {orcid}...")
-
-            works = get_orcid_dois_with_paths(orcid)
-            for work in works:
-                doi = work["doi"]
-                put_code = work["put_code"]
-                metadata = None
-
-                if doi:
-                    print(f"  DOI encontrado: {doi}")
-                    metadata = get_ieee_metadata_from_crossref(doi)
-                    if metadata:
-                        metadata["fuente"] = "crossref_doi"
-                else:
-                    print(f"  Sin DOI, usando ORCID work {put_code}")
-                    orcid_metadata = get_metadata_from_orcid_work(orcid, put_code)
-                    if orcid_metadata:
-                        enriched = search_crossref_by_title(orcid_metadata["titulo"])
-                        if enriched:
-                            metadata = enriched
-                            metadata["fuente"] = "crossref_title"
-                        else:
-                            print(f"    ❌ No good match found for title: {orcid_metadata['titulo']}")
-                            descartados.append({
-                                "codigo": codigo,
-                                "titulo": orcid_metadata["titulo"],
-                                "motivo": "sin_coincidencia"
-                            })
-
+def procesar_orcid_desde_json(data_root=ROOT):
+    data = CVData(data_root)
+    publicaciones, descartados, seen_keys = [], [], set()
+    for row in data.rows('datos'):
+        codigo, orcid = row['codigo'], row['orcid']
+        print(row['nombre'])
+        if orcid == '00' or not orcid.strip():
+            continue
+        for work in get_orcid_dois_with_paths(orcid):
+            doi, put_code = work['doi'], work['put_code']
+            metadata = None
+            if doi:
+                metadata = get_ieee_metadata_from_crossref(doi)
                 if metadata:
-                    metadata["codigo"] = codigo
-                    key = normalize_pub_key(metadata)
-                    if key not in seen_keys:
-                        seen_keys.add(key)
-                        publicaciones.append(metadata)
-
-                time.sleep(0.1)
-
+                    metadata['fuente'] = 'crossref_doi'
+            else:
+                original = get_metadata_from_orcid_work(orcid, put_code)
+                if original:
+                    metadata = search_crossref_by_title(original['titulo'])
+                    if metadata:
+                        metadata['fuente'] = 'crossref_title'
+                    else:
+                        descartados.append({'codigo': codigo, 'titulo': original['titulo'], 'motivo': 'sin_coincidencia'})
+            if metadata:
+                metadata['codigo'] = codigo
+                key = normalize_pub_key(metadata)
+                if key not in seen_keys:
+                    seen_keys.add(key)
+                    publicaciones.append(metadata)
+            time.sleep(0.1)
     for pub in publicaciones:
         for key in pub:
             if isinstance(pub[key], str):
                 pub[key] = limpiar_texto(pub[key])
+    data.replace_table('publicaciones', publicaciones)
+    data.replace_table('publicaciones_descartadas', descartados)
+    print(f'Publicaciones actualizadas en los perfiles JSON: {len(publicaciones)}')
 
-    with open(output_csv, mode="w", newline="", encoding="utf-8") as f:
-        fieldnames = ["codigo", "titulo", "revista", "tipo", "autores", "año", "mes", "dia", "doi", "fuente"]
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(publicaciones)
-    print(f"\n✅ Publicaciones exportadas a {output_csv}")
 
-    if descartados:
-        with open("05_publicaciones_descartadas.csv", mode="w", newline="", encoding="utf-8") as f:
-            fieldnames = ["codigo", "titulo", "motivo"]
-            writer = csv.DictWriter(f, fieldnames=fieldnames)
-            writer.writeheader()
-            writer.writerows(descartados)
-        print(f"\n⚠️ {len(descartados)} publicaciones descartadas exportadas a 06_publicaciones_descartadas.csv")
-    else:
-        print("\n✅ No hubo publicaciones descartadas.")
-
-procesar_orcid_desde_csv()
+if __name__ == '__main__':
+    procesar_orcid_desde_json()

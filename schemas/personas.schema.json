@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Índice de personas",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "schemas/personas.schema.json"
+    },
+    "version": {
+      "const": 1
+    },
+    "personas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{3}[0-9]$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "$schema",
+    "version",
+    "personas"
+  ],
+  "additionalProperties": false
+}

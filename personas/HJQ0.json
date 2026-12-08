@@ -1,0 +1,114 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "HJQ0",
+  "datos": {
+    "nombre": "Herberth Jackson Quirós",
+    "cedula": "107510938",
+    "titulo": "M.Sc.",
+    "telefono": "25509354",
+    "correo": "hjackson@itcr.ac.cr",
+    "oficina": "15",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Contratado por tiempo definido",
+    "fechaCon": "28/01/1998",
+    "colegio": "CFIA",
+    "idCol": "IM-6024",
+    "incCol": "16/07/1991"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Electromecánica",
+      "institucion": "Universidad Fidelitas",
+      "pais": "Costa Rica",
+      "año": "2017"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería Mecánica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1991"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería Mecánica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2003"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería de Protección Contra Incendios",
+      "institucion": "UNED",
+      "pais": "España",
+      "año": "2019"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Diseño Mecánico"
+    },
+    {
+      "area": "Ingeniería Mecánica Aplicada a las Edificaciones"
+    }
+  ],
+  "cursos": [
+    {
+      "codCurso": "MI2101",
+      "curso": "Dibujo Técnico"
+    },
+    {
+      "codCurso": "MI3124",
+      "curso": "Dibujo Industrial"
+    },
+    {
+      "codCurso": "MI2106",
+      "curso": "Estática"
+    },
+    {
+      "codCurso": "MI4136",
+      "curso": "Elementos de Máquinas"
+    }
+  ],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "28/01/1998"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "CIEMI",
+      "nombre": " Colegio de Ingenieros Electricistas Mecánicos e Industriales",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "0",
+      "licTotal": "3",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

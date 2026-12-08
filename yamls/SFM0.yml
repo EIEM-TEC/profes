@@ -1,11 +1,13 @@
 cv:
   name: Sofía Jimenez Monge
-  sections: {}
+  sections:
+    Estado del perfil:
+    - bullet: Información curricular pendiente de completar.
 locale:
   language: spanish
   present: actualmente
 settings:
-  current_date: '2026-06-22'
+  current_date: '2026-12-07'
   render_command:
     output_folder: ../CVs
     dont_generate_html: true

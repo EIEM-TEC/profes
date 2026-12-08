@@ -1,0 +1,126 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "LCR0",
+  "datos": {
+    "nombre": "Luis Felipe Córdoba Ramírez",
+    "cedula": "304600677",
+    "titulo": "M.Sc.",
+    "telefono": "25509347",
+    "correo": "lfcordoba@itcr.ac.cr",
+    "oficina": "22",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0003-2345-1528",
+    "tipoNom": "Propiedad",
+    "fechaCon": "16/07/2018",
+    "colegio": "CFIA",
+    "idCol": "IMI-7082",
+    "incCol": "27/11/2017"
+  },
+  "grados": [
+    {
+      "grado": "Técnico",
+      "campo": "Mecánica de precisión",
+      "institucion": "COVAO",
+      "pais": "Costa Rica",
+      "año": "2010"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2016"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería Mecanica",
+      "institucion": "Universidad de Utah",
+      "pais": "Estados Unidos",
+      "año": "2022"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Energía Solar"
+    }
+  ],
+  "cursos": [
+    {
+      "codCurso": "MI2101",
+      "curso": "Dibujo Técnico"
+    },
+    {
+      "codCurso": "MI2106",
+      "curso": "Estática"
+    },
+    {
+      "codCurso": "MI3101",
+      "curso": "Procesos de Manufactura"
+    }
+  ],
+  "publicaciones": [
+    {
+      "titulo": "Curvature-dependent propulsion of elastic flagella",
+      "revista": "Soft Matter",
+      "tipo": "journal-article",
+      "autores": [
+        "Taylor E. Greenwood",
+        "Luis Felipe Córdoba",
+        "Jian Teng",
+        "Saebom Lee",
+        "Genevieve Dare",
+        "Ebru Demir",
+        "On Shun Pak",
+        "Yong Lin Kong"
+      ],
+      "año": "2025",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1039/D4SM01548G",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/03/2025"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "IEEE",
+      "nombre": "",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [
+    {
+      "titulo": "Automation of ammonia cooling system with a smart relay",
+      "motivo": "sin_coincidencia"
+    }
+  ],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "0",
+      "licTotal": "6",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

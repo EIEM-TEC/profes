@@ -1,0 +1,663 @@
+{
+  "estado": "historico_no_autoritativo",
+  "origen": "proyectos_inv_ext.csv",
+  "registros": [
+    {
+      "codigo": "JRH0;CVS0",
+      "numProy": "0000-0136-0036",
+      "proyecto": "Diseño e implementación de un Sistema de Espectroscopia de impedancia eléctrica para aplicaciones en Bioingeniería",
+      "inicio": "01/01/2016",
+      "fin": "12/31/2019",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería en Electrónica"
+    },
+    {
+      "codigo": "JRH0",
+      "numProy": "5402-1701-1001",
+      "proyecto": "Programa de Energías Limpias del Instituto Tecnológico de Costa Rica (PELTEC)",
+      "inicio": "01/01/2010",
+      "fin": "12/31/2012",
+      "tipo": "Investigación",
+      "nombre": "Química"
+    },
+    {
+      "codigo": "JRH0",
+      "numProy": "0000-0134-1019",
+      "proyecto": "Desarrollo de un sistema integrado para la prueba de sistemas de potencian CubeSats",
+      "inicio": "01/01/2022",
+      "fin": "06/30/2024",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "JRH0;JMJ0;LCG0",
+      "numProy": "00-0134-1016",
+      "proyecto": "Diagnóstico del potencial para la transformación digital de las Asociaciones Administradoras de Acueductos Rurales (ASADAS) en la Región Chorotega",
+      "inicio": "01/01/2022",
+      "fin": "06/30/2023",
+      "tipo": "Extensión",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "JRH0;JMJ0",
+      "numProy": "1341023",
+      "proyecto": "Desarrollo de un plan piloto de digitalización en ASADAS: hacia un mejor aprovechamiento del recurso hídrico mediante la incorporación de sistemas IoT",
+      "inicio": "05/15/2023",
+      "fin": "12/31/2023",
+      "tipo": "Extensión",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "JRH0;JMJ0;GGR0",
+      "numProy": "0000-0134-1025",
+      "proyecto": "Mantenimiento predictivo: desarrollo de sistemas de diagnóstico y pronóstico",
+      "inicio": "01/01/2024",
+      "fin": "12/31/2025",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "JRH0",
+      "numProy": "1341029",
+      "proyecto": "Desarrollo de un sistema de monitoreo y alerta para la detección de la exposición al calor en labores agrícolas: Aplicación en la zafra de la caña de azúcar",
+      "inicio": "01/01/2025",
+      "fin": "12/31/2027",
+      "tipo": "Investigación",
+      "nombre": " Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "JRH0",
+      "numProy": "1460108",
+      "proyecto": "Desarrollo de una plataforma tecnológica escalable y modular para el registro de variables físicas y químicas asociadas a la calidad y abundancia del agua potable",
+      "inicio": "01/01/2025",
+      "fin": "13/31/2027",
+      "tipo": "Investigación",
+      "nombre": "Química"
+    },
+    {
+      "codigo": "JRH0;JMJ0",
+      "numProy": "1340030",
+      "proyecto": "ASADAS-IoT: Desarrollo y transferencia de una plataforma tecnológica escalable; modular y abierta de para la ASADA de Paso Ancho; Oreamuno; Cartago",
+      "inicio": "01/01/2025",
+      "fin": "12/31/2026",
+      "tipo": "Extensión",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "JGF0;CVS0;JRG0",
+      "numProy": "0000-0134-1024",
+      "proyecto": "eWave 2.0: Validación experimental de una estrategia de control óptimo para un sistema de conversión de la energía de las olas para maximizar el aprovechamiento de la energía oceánica",
+      "inicio": "01/01/2024",
+      "fin": "12/31/2025",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "IVG0",
+      "numProy": "5402-1353-1801",
+      "proyecto": "Utilización de madera en pequeños talleres de artesanías y elaboración de muebles en la comunidad de sarchí",
+      "inicio": "1/1/2008",
+      "fin": "06/31/2008",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "IVG0",
+      "numProy": "5402-1401-1011",
+      "proyecto": "Eficiencia y validación de secadoras solares de madera aserrada para pequeña y mediana industria",
+      "inicio": "1/1/2009",
+      "fin": "12/31/2010",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "OGC0;LGG0",
+      "numProy": "5402-1341-0901",
+      "proyecto": "Diseño de propuesta metodológica para reducción de fallas de los motores trifásicos de inducción en Costa Rica",
+      "inicio": "1/2/2009",
+      "fin": "12/30/2009",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "OGC0;LMS0",
+      "numProy": "5402-1341-1001",
+      "proyecto": "Diseño de experimentos para la obtención de modelos de fallas en motores trifásicos de inducción",
+      "inicio": "1/1/2010",
+      "fin": "12/31/2011",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "IVG0",
+      "numProy": "5402-1353-2301",
+      "proyecto": "Evaluación de exposición ocupacional a isocianatos en procesos de aplicación de lacas y pintura en Mueblerías y Talleres de Enderezado y Pintura de Vehículos",
+      "inicio": "1/1/2010",
+      "fin": "12/30/2012",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "LMS0",
+      "numProy": "5402-1341-1101",
+      "proyecto": "Diseño e implementación de los algoritmos para controlar dos celdas flexibles de manufactura usando el método aproximación basada en matrices",
+      "inicio": "1/1/2011",
+      "fin": "12/31/2011",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "OGC0;LMS0",
+      "numProy": "5402-1341-1201",
+      "proyecto": "Validación de la propuesta metodológica:Diseño de una propuesta para la reducción de fallas de los motores trifásicos de inducción",
+      "inicio": "1/1/2011",
+      "fin": "12/31/2011",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "OGC0;JAC0;LMS0",
+      "numProy": "5402-1341-1301",
+      "proyecto": "Sistema Experto para Motores Asistido por Temperatura (SEMAT)",
+      "inicio": "7/1/2012",
+      "fin": "12/30/2016",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "MMC0;CVS0",
+      "numProy": "5401-1341-1401",
+      "proyecto": "i-Plare Reactor: Simulación y diseño de un reactor para gasificación por plasma",
+      "inicio": "1/1/2014",
+      "fin": "12/31/2015",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "CPS;MMC0",
+      "numProy": "5402-1341-1501",
+      "proyecto": "Implementación de un reactor de plasma de Descarga de Barrera Dieléctrica (DBD) para el tratamiento de agua",
+      "inicio": "1/1/2014",
+      "fin": "12/31/2015",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "LGG0",
+      "numProy": "5402-1801-0492",
+      "proyecto": "Situación del Mantenimiento en Costa Rica",
+      "inicio": "7/1/2014",
+      "fin": "6/30/2015",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "LMS0",
+      "numProy": "5402-1801-0505",
+      "proyecto": "Síntesis del Diagnosticador de fallas en un sistema de eventos discretos usando redes de petri coloreadas",
+      "inicio": "7/1/2015",
+      "fin": "12/31/2016",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "GRN0",
+      "numProy": "0000-0134-1012",
+      "proyecto": "I-Plare Reactor 2: Optimización de un reactor de gasificación por plasma",
+      "inicio": "1/1/2016",
+      "fin": "12/31/2017",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "COZ0",
+      "numProy": "0000-0134-1014",
+      "proyecto": "Estudio de materiales diseño y métodos de manufactura aditiva para estructura modular de soporte para bobinas superconductoras",
+      "inicio": "1/1/2017",
+      "fin": "12/31/2018",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "LMS0",
+      "numProy": "5402-1341-1601",
+      "proyecto": "Tarjeta Electrónica de potencia para administrar conexiones eléctricas de dos cadenas de paneles solares",
+      "inicio": "2/27/2017",
+      "fin": "12/31/2018",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "GRN0;FMG0;COZ0;NUS0",
+      "numProy": "0000-0134-1015",
+      "proyecto": "Optimización de un perfil aerodinámico de una turbina eólica de eje horizontal para aplicaciones de pequeña escala en zonas boscosas",
+      "inicio": "1/1/2018",
+      "fin": "2/4/2021",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "LMS0",
+      "numProy": "5402-1341-1701",
+      "proyecto": "Diagnostico y gestión de fallos en arreglos de paneles solares basados en algoritmos livianos: bajo el paradigma de computación de borde",
+      "inicio": "2/18/2019",
+      "fin": "2/4/2021",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "GGR0;GRN0",
+      "numProy": "5402-1341-1801",
+      "proyecto": "Modelado de la futura penetración de Vehículos Eléctricos para realizar estudios de eléctricos y ambientales para Costa Rica",
+      "inicio": "1/1/2020",
+      "fin": "12/31/2022",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "LMS0",
+      "numProy": "5402-1360-4201",
+      "proyecto": "Identificación de fallas en instalaciones solares fotovoltaicas",
+      "inicio": "1/1/2020",
+      "fin": "6/30/2023",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "JMH0",
+      "numProy": "5402-1360-4301",
+      "proyecto": "Sistema robotizado semiautomático para limpieza de cielorrasos metálicos en industria y matrices de paneles fotovoltaicos",
+      "inicio": "1/1/2020",
+      "fin": "12/31/2022",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "JMJ0",
+      "numProy": "0000-0146-0083",
+      "proyecto": "Desarrollo de matrices porosas extracelulares con propiedades eléctricas (MECC) para el estudio in vitro de tejido celular",
+      "inicio": "5/2/2021",
+      "fin": "12/31/2022",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "GRN0;MJC0;JMJ0;LMS0",
+      "numProy": "0000-0134-1017",
+      "proyecto": "Desempeño de turbinas eólicas de eje horizontal con dispositivos de control de flujo en condiciones de turbulencia",
+      "inicio": "7/1/2022",
+      "fin": "6/30/2024",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "RMC0;JMJ0;LMS0;GRN0",
+      "numProy": "0000-0134-1018",
+      "proyecto": "Requerimientos para lograr la factibilidad de turbinas eólicas comerciales de pequeña escala en Costa Rica",
+      "inicio": "7/1/2022",
+      "fin": "6/30/2024",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "GGR0",
+      "numProy": "5402-1341-1901",
+      "proyecto": "Estimación del Límite Técnico permisible para la penetración de energías renovables y generación distribuida en el Sistema Eléctrico Nacional",
+      "inicio": "1/1/2023",
+      "fin": "12/31/2024",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "CVS0;JGF0;JRG0",
+      "numProy": "0000-0134-1024",
+      "proyecto": "eWave 2.0: Validación experimental de una estrategia de control óptimo para un sistema de conversión de la energía de las olas para maximizar el aprovechamiento de la energía oceánica",
+      "inicio": "1/1/2024",
+      "fin": "12/31/2025",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "LMS0;CVS0",
+      "numProy": "0000-0134-1026",
+      "proyecto": "Sistema de enfriamiento pasivo para paneles fotovoltaicos mono-faciales",
+      "inicio": "1/1/2024",
+      "fin": "12/31/2025",
+      "tipo": "",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "codigo": "NUS0",
+      "numProy": "0000-0149-0036",
+      "proyecto": "Estudio del comportamiento biomecánico-osteointegración de implantes biomédicos procesados con tecnologías de manufactura avanzada",
+      "inicio": "1/1/2024",
+      "fin": "12/31/2026",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "HEV0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "AGZ0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "FBG0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "JGC0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "JPS0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "MBC0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "GMJ0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "HJQ0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "LSM0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "LAR0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "LMC0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "LCR0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "NVP0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "VJH0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "CPS0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "GBG0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "OMR0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "SMO0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "ECV0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "SFM0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "BMC0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "DMH0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "NRQ0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "MSQ0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "AAV0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "ALL0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "AAG0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "AVH0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "CMM0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "DGR0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "EMP0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "JBC0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "JOS0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "LAC0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "MJA0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    },
+    {
+      "codigo": "SMG0",
+      "numProy": "",
+      "proyecto": "",
+      "inicio": "",
+      "fin": "",
+      "tipo": "",
+      "nombre": ""
+    }
+  ]
+}

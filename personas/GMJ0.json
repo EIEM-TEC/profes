@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "GMJ0",
+  "datos": {
+    "nombre": "Gonzalo Mora Jiménez",
+    "cedula": "109900277",
+    "titulo": "M.Sc.",
+    "telefono": "25509354",
+    "correo": "gonmora@itcr.ac.cr",
+    "oficina": "2",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0001-9059-3388",
+    "tipoNom": "Contratado por tiempo definido",
+    "fechaCon": "01/06/2023",
+    "colegio": "CFIA",
+    "idCol": "IE-11853",
+    "incCol": "29/05/2002"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería Eléctrica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2002"
+    },
+    {
+      "grado": "Especialización",
+      "campo": "Mercados Energéticos",
+      "institucion": "Universidad Nacional de Colombia",
+      "pais": "Colombia",
+      "año": "2013"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería Eléctrica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2010"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Modelado y simulación de redes eléctricas de media y alta tensión"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2025"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "CIEMI",
+      "nombre": " Colegio de Ingenieros Electricistas Mecánicos e Industriales",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "2",
+      "licTotal": "2",
+      "licDesarrollo": "0",
+      "mscReciente": "1",
+      "mscTotal": "1",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

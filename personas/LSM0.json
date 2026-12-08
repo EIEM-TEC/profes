@@ -1,0 +1,90 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "LSM0",
+  "datos": {
+    "nombre": "Laura Salas Moya",
+    "cedula": "108550529",
+    "titulo": "M.Sc.",
+    "telefono": "25509354",
+    "correo": "lausalas@itcr.ac.cr",
+    "oficina": "2",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/08/2016",
+    "colegio": "CIEMI",
+    "idCol": "IMI-9143",
+    "incCol": "26/11/1998"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería Mecánica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1998"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Administración de Proyectos de Construcción",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2010"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Diseño integrado de proyectos para la optimización de costos y tiempos de construcción"
+    },
+    {
+      "area": "Eficiencia energética de los edificios desde su concepción y diseño inicial"
+    },
+    {
+      "area": "Normalización de especificaciones para proyectos de construcción según Master Format"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesora Instructora",
+      "fecha": "01/08/2016"
+    },
+    {
+      "categoria": "Profesora Adjunta",
+      "fecha": "21/03/2024"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "CIEMI",
+      "nombre": " Colegio de Ingenieros Electricistas Mecánicos e Industriales",
+      "codigo_membresia": "IM-9143"
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "5",
+      "licTotal": "5",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "1",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

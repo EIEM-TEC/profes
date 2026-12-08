@@ -1,0 +1,38 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "ALL0",
+  "datos": {
+    "nombre": "Ana Laura Loría",
+    "cedula": "",
+    "titulo": "",
+    "telefono": "",
+    "correo": "",
+    "oficina": "",
+    "escuela": "",
+    "sede": "",
+    "orcid": "",
+    "tipoNom": "",
+    "fechaCon": "",
+    "colegio": "",
+    "idCol": "",
+    "incCol": ""
+  },
+  "grados": [],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

@@ -47,3 +47,11 @@ perfil de contratación aprobado. Elaborar un perfil formal desde requisitos
 institucionales vigentes si se retoma.
 
 [Contexto de coordinación](../CHAT_CONTEXT.md). No se conservan transcripciones.
+
+## Migración posterior autorizada por el usuario
+
+El 7 de diciembre de 2026 el usuario pidió pasar toda la información de CV a JSON.
+Las referencias a CSV numerados en esta nota son históricas: las fuentes actuales
+son personas.json, personas/<CODIGO>.json y proyectos.json. Los acuerdos del
+I semestre 2027 se mantienen en un único asignaciones_docentes.json, sin grupos,
+y siguen en definición. La clasificación manual de saberes permanece independiente.

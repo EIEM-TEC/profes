@@ -1,0 +1,436 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "LMS0",
+  "datos": {
+    "nombre": "Luis Diego Murillo Soto",
+    "cedula": "109320672",
+    "titulo": "Dr.-Ing.",
+    "telefono": "25509347",
+    "correo": "lmurillo@itcr.ac.cr",
+    "oficina": "7",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-6601-1082",
+    "tipoNom": "Propiedad",
+    "fechaCon": "19/07/2002",
+    "colegio": "CFIA",
+    "idCol": "IMI-9821",
+    "incCol": "30/10/2000"
+  },
+  "grados": [
+    {
+      "grado": "Técnico",
+      "campo": "Electrónica",
+      "institucion": "COVAO",
+      "pais": "Costa Rica",
+      "año": "1994"
+    },
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1999"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería en Computación",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2004"
+    },
+    {
+      "grado": "Especialización",
+      "campo": "Robótica Industrial",
+      "institucion": "CNAD",
+      "pais": "México",
+      "año": "2006"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería Electrica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2016"
+    },
+    {
+      "grado": "Doctorado",
+      "campo": "Ingeniería",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2022"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Sistemas automáticos de gestión de fallos en sistemas fotovoltaicos"
+    },
+    {
+      "area": "Desarrollo de algoritmos de detección y diagnóstico de fallos basados en redes neuronales"
+    },
+    {
+      "area": "Desarrollo de modelos de sistemas de eventos discretos"
+    },
+    {
+      "area": "Desarrollo de algoritmos de control y automatización usando redes de Petri"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [
+    {
+      "titulo": "Distributed Detection Algorithm for Photo-Voltaic Solar Arrays Based on Least Significant Difference Test",
+      "revista": "Communications in Computer and Information Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Luis D. Murillo-Soto",
+        "Carlos Meza",
+        "Cindy Calderón-Arce"
+      ],
+      "año": "2025",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-031-85324-1_3",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Low-Cost IoT System Prototype to Detect Supbotimal Conditions in PV Arrays",
+      "revista": "Communications in Computer and Information Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Leonardo Cardinale-Villalobos",
+        "Luis D. Murillo-Soto",
+        "Rubén Brenes"
+      ],
+      "año": "2025",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-031-85324-1_1",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Detection of Suboptimal Conditions in Photovoltaic Systems Integrating Data from Several Domains",
+      "revista": "Communications in Computer and Information Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Leonardo Cardinale-Villalobos",
+        "Luis D. Murillo-Soto",
+        "Efrén Jimenez-Delgado",
+        "Jose Andrey Sequeira"
+      ],
+      "año": "2024",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-031-52517-9_2",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Validation of an outdoor efficiency model for photovoltaic modules",
+      "revista": "Revista Facultad de Ingeniería Universidad de Antioquia",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis Diego Murillo-Soto",
+        "Carlos Meza-Benavides"
+      ],
+      "año": "2022",
+      "mes": "9",
+      "dia": "12",
+      "doi": "10.17533/udea.redin.20220991",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Evaluación de la producción energética para el sistema fotovoltaico con microinversores instalado en el edificio de rectoría del Tecnológico de Costa Rica",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis Diego Murillo-Soto",
+        "Hugo Sánchez-Ortiz",
+        "Carlos Meza"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "1",
+      "doi": "10.18845/tm.v35i7.6334",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Quantitative Comparison of Infrared Thermography, Visual Inspection, and Electrical Analysis Techniques on Photovoltaic Modules: A Case Study",
+      "revista": "Energies",
+      "tipo": "journal-article",
+      "autores": [
+        "Leonardo Cardinale-Villalobos",
+        "Carlos Meza",
+        "Abel Méndez-Porras",
+        "Luis D. Murillo-Soto"
+      ],
+      "año": "2022",
+      "mes": "3",
+      "dia": "2",
+      "doi": "10.3390/en15051841",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Detection Criterion for Progressive Faults in Photovoltaic Modules Based on Differential Voltage Measurements",
+      "revista": "Applied Sciences",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis Diego Murillo-Soto",
+        "Carlos Meza"
+      ],
+      "año": "2022",
+      "mes": "3",
+      "dia": "1",
+      "doi": "10.3390/app12052565",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Automated Fault Management System in a Photovoltaic Array: A Reconfiguration-Based Approach",
+      "revista": "Energies",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis D. Murillo-Soto",
+        "Carlos Meza"
+      ],
+      "año": "2021",
+      "mes": "4",
+      "dia": "23",
+      "doi": "10.3390/en14092397",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Detection of Suboptimal Conditions in Photovoltaic Installations for Household-Prosumers",
+      "revista": "Lecture Notes in Networks and Systems",
+      "tipo": "book-chapter",
+      "autores": [
+        "Dalberth Corrales",
+        "Leonardo Cardinale-Villalobos",
+        "Carlos Meza",
+        "Luis Diego Murillo-Soto"
+      ],
+      "año": "2022",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-030-78901-5_3",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Experimental Comparison of Visual Inspection and Infrared Thermography for the Detection of Soling and Partial Shading in Photovoltaic Arrays",
+      "revista": "Communications in Computer and Information Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Leonardo Cardinale-Villalobos",
+        "Carlos Meza",
+        "Luis D. Murillo-Soto"
+      ],
+      "año": "2021",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-030-69136-3_21",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Photovoltaic Array Fault Detection Algorithm Based on Least Significant Difference Test",
+      "revista": "Communications in Computer and Information Science",
+      "tipo": "book-chapter",
+      "autores": [
+        "Luis Diego Murillo-Soto",
+        "Carlos Meza"
+      ],
+      "año": "2020",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-030-61834-6_43",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Fault detection in solar arrays based on an efficiency threshold",
+      "revista": "2020 IEEE 11th Latin American Symposium on Circuits &amp; Systems (LASCAS)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Luis D. Murillo-Soto",
+        "Carlos Meza"
+      ],
+      "año": "2020",
+      "mes": "2",
+      "dia": "",
+      "doi": "10.1109/lascas45839.2020.9069046",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Diagnose Algorithm and Fault Characterization for Photovoltaic Arrays: A Simulation Study",
+      "revista": "Lecture Notes in Electrical Engineering",
+      "tipo": "book-chapter",
+      "autores": [
+        "Luis D. Murillo-Soto",
+        "Carlos Meza"
+      ],
+      "año": "2020",
+      "mes": "",
+      "dia": "",
+      "doi": "10.1007/978-3-030-37161-6_43",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "A Simple Temperature and Irradiance-Dependent Expression for the Efficiency of Photovoltaic Cells and Modules",
+      "revista": "2018 IEEE 38th Central America and Panama Convention (CONCAPAN XXXVIII)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Luis D. Murillo-Soto",
+        "Carlos Meza"
+      ],
+      "año": "2018",
+      "mes": "11",
+      "dia": "",
+      "doi": "10.1109/CONCAPAN.2018.8596458",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Detección de faltas en motores eléctricos con base en índices de potencias y redes neuronales",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis Diego Murillo-Soto",
+        "Cindy Calderón-Arce",
+        "Geovanni Figueroa-Mata"
+      ],
+      "año": "2018",
+      "mes": "3",
+      "dia": "22",
+      "doi": "10.18845/tm.v31i1.3499",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Diseño e implementación del sistema de diagnóstico de fallos usando redes de petri interpretadas y coloreadas",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis Diego Murillo-Soto"
+      ],
+      "año": "2018",
+      "mes": "3",
+      "dia": "22",
+      "doi": "10.18845/tm.v31i1.3493",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Identification of the Internal Resistance in Solar Modules Under Dark Conditions Using Differential Evolution Algorithm",
+      "revista": "2018 IEEE International Work Conference on Bioinspired Intelligence (IWOBI)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Luis D. Murillo-Soto",
+        "Geovanni Figueroa-Mata",
+        "Carlos Meza"
+      ],
+      "año": "2018",
+      "mes": "7",
+      "dia": "",
+      "doi": "10.1109/IWOBI.2018.8464197",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Voltage measurement in a reconfigurable solar array with series-parallel topology",
+      "revista": "2017 IEEE 37th Central America and Panama Convention (CONCAPAN XXXVII)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Luis D. Murillo-Soto",
+        "Carlos Meza"
+      ],
+      "año": "2017",
+      "mes": "11",
+      "dia": "",
+      "doi": "10.1109/CONCAPAN.2017.8278484",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Automation of small-scale with Open Hardware",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis Diego Murillo-Soto"
+      ],
+      "año": "2015",
+      "mes": "3",
+      "dia": "3",
+      "doi": "10.18845/tm.v28i1.2188",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Diseño del programa de control para una celda de manufactura flexible didáctica",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Luis Diego Murillo-Soto"
+      ],
+      "año": "2014",
+      "mes": "9",
+      "dia": "1",
+      "doi": "10.18845/tm.v27i3.2065",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/07/2007"
+    },
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "01/07/2012"
+    },
+    {
+      "categoria": "Profesor Catedrático",
+      "fecha": "01/07/2018"
+    },
+    {
+      "categoria": "Profesor Catedrático Paso1",
+      "fecha": "01/09/2021"
+    },
+    {
+      "categoria": "Profesor Catedrático Paso2",
+      "fecha": "01/07/2024"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "IEEE",
+      "nombre": "",
+      "codigo_membresia": "94891290"
+    }
+  ],
+  "publicaciones_descartadas": [
+    {
+      "titulo": "Sistema experto para motores asistido por temperatura (SEMAT)",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Simulación de un sistema de manufactura flexible con redes de Petri coloreadas",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Redes de Petri: Modelado e implementación de algoritmos para autómatas programables",
+      "motivo": "sin_coincidencia"
+    }
+  ],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "2",
+      "licTotal": "35",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "1",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "OGC0",
+  "datos": {
+    "nombre": "Osvaldo Guerrero Castro",
+    "cedula": "900970704",
+    "titulo": "M.Sc.",
+    "telefono": "25509345",
+    "correo": "oguerrero@tec.ac.cr",
+    "oficina": "6",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/01/1998",
+    "colegio": "CFIA",
+    "idCol": "IMI-8293",
+    "incCol": "30/05/1997"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1995"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2001"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería Electromecánica",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2003"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Detección y diagnóstico de fallas de motores eléctricos"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/01/2001"
+    },
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "01/01/2010"
+    },
+    {
+      "categoria": "Profesor Catedrático",
+      "fecha": "01/01/2013"
+    },
+    {
+      "categoria": "Profesor Catedrático Paso1",
+      "fecha": "01/01/2018"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "IEEE",
+      "nombre": "",
+      "codigo_membresia": "90462738"
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "5",
+      "licTotal": "27",
+      "licDesarrollo": "1",
+      "mscReciente": "0",
+      "mscTotal": "1",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

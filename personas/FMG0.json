@@ -1,0 +1,106 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "FMG0",
+  "datos": {
+    "nombre": "Frank Marín Guillén",
+    "cedula": "113590776",
+    "titulo": "M.Sc.",
+    "telefono": "25509380",
+    "correo": "fmarin@itcr.ac.cr",
+    "oficina": "31",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-0136-5728",
+    "tipoNom": "Propiedad",
+    "fechaCon": "18/07/2016",
+    "colegio": "CFIA",
+    "idCol": "IMI-26245",
+    "incCol": "01/01/2015"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2013"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería en Microsistemas",
+      "institucion": "Albert-Ludwings Universitat Freiburg",
+      "pais": "Alemania",
+      "año": "2023"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [
+    {
+      "idioma": "Inglés",
+      "detalle": "TOEFL 109/120 iBT"
+    },
+    {
+      "idioma": "Alemán",
+      "detalle": "A2.1 MCER"
+    }
+  ],
+  "areas_interes": [
+    {
+      "area": "Microsistemas"
+    },
+    {
+      "area": "Modelado de Materiales"
+    },
+    {
+      "area": "DDMM"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [
+    {
+      "titulo": "Modelo dinámico de la velocidad del viento en una zona boscosa tropical",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Gustavo Murillo-Zumbado",
+        "Frank Marín-Guillén",
+        "Pedro Casanova-Treto"
+      ],
+      "año": "2022",
+      "mes": "3",
+      "dia": "30",
+      "doi": "10.18845/tm.v35i2.5465",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2025"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "0",
+      "licTotal": "0",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

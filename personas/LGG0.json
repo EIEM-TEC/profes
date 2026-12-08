@@ -1,0 +1,93 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "LGG0",
+  "datos": {
+    "nombre": "Luis Gómez Gutierrez",
+    "cedula": "900840033",
+    "titulo": "Mag.",
+    "telefono": "25509340",
+    "correo": "lugomez@itcr.a.cr",
+    "oficina": "24",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "27/01/2014",
+    "colegio": "CFIA",
+    "idCol": "IMI-7219",
+    "incCol": "10/1994"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1994"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2001"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Gestión de Activos",
+      "institucion": "PMM Business School",
+      "pais": "España",
+      "año": "2016"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Automatización Industrial"
+    },
+    {
+      "area": "Gestión de Activos"
+    },
+    {
+      "area": "Gestión de Mantenimiento"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "01/01/2025"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "CITEC",
+      "nombre": "Colegio de Ingenieros Tecnólogos",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "15",
+      "licTotal": "30",
+      "licDesarrollo": "0",
+      "mscReciente": "5",
+      "mscTotal": "10",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

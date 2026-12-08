@@ -1,0 +1,88 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "IVG0",
+  "datos": {
+    "nombre": "Ignacio del Valle Granados",
+    "cedula": "107880137",
+    "titulo": "M.Sc.",
+    "telefono": "25509346",
+    "correo": "idelvalle@itcr.ac.cr",
+    "oficina": "9",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "01/01/2005",
+    "colegio": "CFIA",
+    "idCol": "IMI-8287",
+    "incCol": "30/05/1997"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería Mecánica",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "1996"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Administración de Ingeniería Electromecánica",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2003"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Gestión, Generación y Distribución de Energía",
+      "institucion": "Universidad de Cadíz",
+      "pais": "España",
+      "año": "2015"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Sistemas mecánicos para Edificaciones"
+    },
+    {
+      "area": "Energías renovables"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "01/01/2006"
+    },
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "01/01/2011"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "10",
+      "licTotal": "66",
+      "licDesarrollo": "0",
+      "mscReciente": "5",
+      "mscTotal": "21",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

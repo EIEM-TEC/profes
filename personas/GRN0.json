@@ -1,0 +1,339 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "GRN0",
+  "datos": {
+    "nombre": "Gustavo Richmond Navarro",
+    "cedula": "206030533",
+    "titulo": "Dr.-Ing.",
+    "telefono": "25509345",
+    "correo": "grichmond@itcr.ac.cr",
+    "oficina": "8",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0001-5147-5952",
+    "tipoNom": "Propiedad",
+    "fechaCon": "02/02/2009",
+    "colegio": "CFIA",
+    "idCol": "IMI-19574",
+    "incCol": "25/09/2008"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Física",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2009"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2008"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ciencias de la Ingeniería Mecánica",
+      "institucion": "Universidad de Chile",
+      "pais": "Chile",
+      "año": "2014"
+    },
+    {
+      "grado": "Doctorado",
+      "campo": "Ingeniería",
+      "institucion": "Universidad de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2022"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Simulación"
+    },
+    {
+      "area": "Aerodinámica"
+    },
+    {
+      "area": "Métodos numéricos"
+    },
+    {
+      "area": "Optimización"
+    },
+    {
+      "area": "Energía Eólica"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [
+    {
+      "titulo": "Roughness sub-layer wind speed model for tropical wooded areas",
+      "revista": "Wind Engineering",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Mariana Montenegro-Montero",
+        "Pedro Casanova-Treto",
+        "Franklin Hernández-Castro",
+        "Jorge Monge-Fallas"
+      ],
+      "año": "2022",
+      "mes": "1",
+      "dia": "7",
+      "doi": "10.1177/0309524X211050081",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Shrouded wind turbine performance in yawed turbulent flow conditions",
+      "revista": "Wind Engineering",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Takanori Uchida",
+        "Williams R. Calderón-Muñoz"
+      ],
+      "año": "2021",
+      "mes": "8",
+      "dia": "4",
+      "doi": "10.1177/0309524X211036041",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Aerodynamic performance simulation of three selected airfoils",
+      "revista": "Universidad Ciencia y Tecnología",
+      "tipo": "journal-article",
+      "autores": [
+        "Mariana Montenegro Montero",
+        "Gustavo Richmond Navarro"
+      ],
+      "año": "2021",
+      "mes": "12",
+      "dia": "12",
+      "doi": "10.47460/uct.v25i111.532",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Generalidades del recurso eólico en Costa Rica: caso de estudio de la provincia de Cartago",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Murillo-Zumbado",
+        "Gustavo Richmond-Navarro",
+        "Pedro Casanova-Treto",
+        "Julio César Rojas-Gómez"
+      ],
+      "año": "2021",
+      "mes": "9",
+      "dia": "30",
+      "doi": "10.18845/tm.v34i4.5274",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Efecto de un difusor tipo wind lens en flujo turbulento",
+      "revista": "Uniciencia",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Pedro Casanova-Treto",
+        "Franklin Hernández-Castro"
+      ],
+      "año": "2021",
+      "mes": "7",
+      "dia": "31",
+      "doi": "10.15359/ru.35-2.7",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Research Opportunities for Renewable Energy Electrification in Remote Areas of Costa Rica",
+      "revista": "Perspectives on Global Development and Technology",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Rolando Madriz-Vargas",
+        "Noel Ureña-Sandí",
+        "Fabian Barrientos-Johansson"
+      ],
+      "año": "2019",
+      "mes": "12",
+      "dia": "10",
+      "doi": "10.1163/15691497-12341530",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Dimensionamiento de sistemas fotovoltaicos mediante una interfaz gráfica",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Kenneth Vega-Carranza",
+        "Juan Francisco Piedra-Segura",
+        "Gustavo Richmond-Navarro"
+      ],
+      "año": "2019",
+      "mes": "7",
+      "dia": "26",
+      "doi": "10.18845/tm.v32i3.4480",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Estado actual de la investigación sobre turbinas eólicas en Costa Rica",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Gustavo Murillo-Zumbado",
+        "Pedro Casanova-Treto",
+        "Juan Francisco Piedra-Segura"
+      ],
+      "año": "2019",
+      "mes": "5",
+      "dia": "16",
+      "doi": "10.18845/tm.v32i2.4349",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "CFD Modeling of Plasma Gasification Reactor for Municipal Solid Waste",
+      "revista": "IEEE Transactions on Plasma Science",
+      "tipo": "journal-article",
+      "autores": [
+        "Francisco Rojas-Perez",
+        "Jose A. Castillo-Benavides",
+        "Gustavo Richmond-Navarro",
+        "Esteban Zamora"
+      ],
+      "año": "2018",
+      "mes": "7",
+      "dia": "",
+      "doi": "10.1109/TPS.2018.2844867",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "High correlation models for small scale Magnus wind turbines",
+      "revista": "2018 5th International Conference on Renewable Energy: Generation and Applications (ICREGA)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Noel Urena-Sandi",
+        "Giancarlo Rodriguez"
+      ],
+      "año": "2018",
+      "mes": "2",
+      "dia": "",
+      "doi": "10.1109/ICREGA.2018.8337574",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "A Magnus Wind Turbine Power Model Based on Direct Solutions Using the Blade Element Momentum Theory and Symbolic Regression",
+      "revista": "IEEE Transactions on Sustainable Energy",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro",
+        "Williams R. Calderon-Munoz",
+        "Richard LeBoeuf",
+        "Pablo Castillo"
+      ],
+      "año": "2017",
+      "mes": "1",
+      "dia": "",
+      "doi": "10.1109/TSTE.2016.2604082",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Desempeño de turbinas eólicas Magnus de eje horizontal en función de sus variables geométricas y cinemáticas",
+      "revista": "Revista Tecnología en Marcha",
+      "tipo": "journal-article",
+      "autores": [
+        "Gustavo Richmond-Navarro"
+      ],
+      "año": "2016",
+      "mes": "4",
+      "dia": "20",
+      "doi": "10.18845/tm.v29i1.2537",
+      "fuente": "crossref_title"
+    },
+    {
+      "titulo": "Optimización y análisis de sensibilidad de turbinas eólicas Magnus de pequeña escala",
+      "revista": "Proceedings of the 14th LACCEI International Multi-Conference for Engineering, Education, and Technology: “Engineering Innovations for Global Sustainability”",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Gustavo Richmond Navarro"
+      ],
+      "año": "2016",
+      "mes": "",
+      "dia": "",
+      "doi": "10.18687/laccei2016.1.1.027",
+      "fuente": "crossref_title"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "02/02/2009"
+    },
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "21/03/2013"
+    },
+    {
+      "categoria": "Intermedio Profesor Asociado",
+      "fecha": "16/04/2015"
+    },
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "16/10/2017"
+    },
+    {
+      "categoria": "Intermedio Profesor Catedrático",
+      "fecha": "12/05/2021"
+    },
+    {
+      "categoria": "Profesor Catedrático",
+      "fecha": "16/10/2023"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [
+    {
+      "titulo": "Safety design of a hybrid wind-solar energy system for rural remote areas in Costa Rica",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Three-dimensional interpolation on scalar fields",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Aerodinámica de turbinas eólicas magnus de eje horizontal y su potencial uso en ambientes urbanos",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Modelo de evaluación directa para predecir el rendimiento de turbinas eólicas de eje horizontal",
+      "motivo": "sin_coincidencia"
+    },
+    {
+      "titulo": "Programa de mantenimiento preventivo para sistemas de generación de aire medicado y vaćıo grado médico. Especificaciones técnicas de un cartel de licitación para compra de sistema de generación de vaćıo grado médico",
+      "motivo": "sin_coincidencia"
+    }
+  ],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "0",
+      "licTotal": "9",
+      "licDesarrollo": "3",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

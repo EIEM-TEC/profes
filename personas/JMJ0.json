@@ -1,0 +1,192 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "JMJ0",
+  "datos": {
+    "nombre": "Juan José Montero Jiménez",
+    "cedula": "304270545",
+    "titulo": "Dr.-Ing.",
+    "telefono": "25509338",
+    "correo": "juan.montero@itcr.ac.cr",
+    "oficina": "5",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-3215-3736",
+    "tipoNom": "Propiedad",
+    "fechaCon": "06/02/2013",
+    "colegio": "CFIA",
+    "idCol": "IMI-23499",
+    "incCol": "30/11/2011"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2011"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería Aeroespacial",
+      "institucion": "ISAE-SUPAERO",
+      "pais": "Francia",
+      "año": "2018"
+    },
+    {
+      "grado": "Doctorado",
+      "campo": "Ingeniería Industrial e Informática",
+      "institucion": "ISAE-SUPAERO",
+      "pais": "Francia",
+      "año": "2022"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Ingeniería de sistemas"
+    },
+    {
+      "area": "Mantenimiento predictivo"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [
+    {
+      "titulo": "An ontology model for maintenance strategy selection and assessment",
+      "revista": "Journal of Intelligent Manufacturing",
+      "tipo": "journal-article",
+      "autores": [
+        "Juan José Montero Jiménez",
+        "Rob Vingerhoeds",
+        "Bernard Grabot",
+        "Sébastien Schwartz"
+      ],
+      "año": "2021",
+      "mes": "11",
+      "dia": "29",
+      "doi": "10.1007/s10845-021-01855-3",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "An unsupervised approach for health index building and for similarity-based remaining useful life estimation",
+      "revista": "Computers in Industry",
+      "tipo": "journal-article",
+      "autores": [
+        "Sébastien Schwartz",
+        "Juan José Montero Jiménez",
+        "Rob Vingerhoeds",
+        "Michel Salaün"
+      ],
+      "año": "2022",
+      "mes": "10",
+      "dia": "",
+      "doi": "10.1016/J.COMPIND.2022.103716",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Enhancing predictive maintenance architecture process by using ontology-enabled Case-Based Reasoning",
+      "revista": "2021 IEEE International Symposium on Systems Engineering (ISSE)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Juan Jose Montero-Jimenez",
+        "Rob Vingerhoeds",
+        "Bernard Grabot"
+      ],
+      "año": "2021",
+      "mes": "9",
+      "dia": "13",
+      "doi": "10.1109/ISSE51541.2021.9582535",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Towards multi-model approaches to predictive maintenance: A systematic literature survey on diagnostics and prognostics",
+      "revista": "Journal of Manufacturing Systems",
+      "tipo": "journal-article",
+      "autores": [
+        "Juan José Montero Jimenez",
+        "Sébastien Schwartz",
+        "Rob Vingerhoeds",
+        "Bernard Grabot",
+        "Michel Salaün"
+      ],
+      "año": "2020",
+      "mes": "7",
+      "dia": "",
+      "doi": "10.1016/j.jmsy.2020.07.008",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "A fault mode identification methodology based on self-organizing map",
+      "revista": "Neural Computing and Applications",
+      "tipo": "journal-article",
+      "autores": [
+        "Sébastien Schwartz",
+        "Juan José Montero Jimenez",
+        "Michel Salaün",
+        "Rob Vingerhoeds"
+      ],
+      "año": "2020",
+      "mes": "1",
+      "dia": "1",
+      "doi": "10.1007/S00521-019-04692-X",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "A System Engineering Approach to Predictive Maintenance Systems: from needs and desires to logical architecture",
+      "revista": "2019 International Symposium on Systems Engineering (ISSE)",
+      "tipo": "proceedings-article",
+      "autores": [
+        "Juan Jose Montero Jimenez",
+        "Rob Vingerhoeds"
+      ],
+      "año": "2019",
+      "mes": "10",
+      "dia": "",
+      "doi": "10.1109/ISSE46696.2019.8984559",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "06/02/2013"
+    },
+    {
+      "categoria": "Profesor Adjunto",
+      "fecha": "23/10/2023"
+    },
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "23/10/2O23"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [
+    {
+      "titulo": "INTEGRATING ONTOLOGIES AND CASE-BASED REASONING FOR THE DEVELOPMENT OF KNOWLEDGE-INTENSIVE INTELLIGENT SYSTEMS",
+      "motivo": "sin_coincidencia"
+    }
+  ],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "6",
+      "licTotal": "8",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

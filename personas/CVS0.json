@@ -1,0 +1,233 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "CVS0",
+  "datos": {
+    "nombre": "Christopher Vega Sánchez",
+    "cedula": "112690215",
+    "titulo": "Ph.D.",
+    "telefono": "25509380",
+    "correo": "cvega@itcr.ac.cr",
+    "oficina": "20",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "0000-0002-2174-8291",
+    "tipoNom": "Propiedad",
+    "fechaCon": "09/02/2009",
+    "colegio": "CFIA",
+    "idCol": "IMI-19694",
+    "incCol": "10/12/2008"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2008"
+    },
+    {
+      "grado": "Maestría",
+      "campo": "Ingeniería en Microsistemas Electromecánicos",
+      "institucion": "Albert Ludwing University Freiburg",
+      "pais": "Alemania",
+      "año": "2013"
+    },
+    {
+      "grado": "Doctorado",
+      "campo": "Ingeniería de Superficies",
+      "institucion": "Universidad de Sídney",
+      "pais": "Australia",
+      "año": "2022"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [
+    {
+      "idioma": "Inglés",
+      "detalle": "TOEFL 104/120 iBT"
+    }
+  ],
+  "areas_interes": [
+    {
+      "area": "Diseño Mecánico"
+    },
+    {
+      "area": "Microfluídica"
+    },
+    {
+      "area": "Energía Oceánica"
+    }
+  ],
+  "cursos": [
+    {
+      "codCurso": "MI2106",
+      "curso": "Estática"
+    },
+    {
+      "codCurso": "MI2101",
+      "curso": "Dibujo Técnico"
+    }
+  ],
+  "publicaciones": [
+    {
+      "titulo": "Experimental Study of Gas Microbubbles on Oil‐Infused Wrinkled Surfaces",
+      "revista": "Advanced Materials Interfaces",
+      "tipo": "journal-article",
+      "autores": [
+        "Leo James",
+        "Christopher Vega‐Sánchez",
+        "Priya Mehta",
+        "Xuehua Zhang",
+        "Chiara Neto"
+      ],
+      "año": "2025",
+      "mes": "4",
+      "dia": "27",
+      "doi": "10.1002/admi.202500160",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Encapsulation of Oil Droplets Using Film-Forming Janus Nanoparticles",
+      "revista": "Langmuir",
+      "tipo": "journal-article",
+      "autores": [
+        "Geosmin Turpin",
+        "Duc Nguyen",
+        "Kathryn Isobel Sypkes",
+        "Christopher Vega-Sánchez",
+        "Tim Davey",
+        "Brian S. Hawkett",
+        "Chiara Neto"
+      ],
+      "año": "2025",
+      "mes": "1",
+      "dia": "29",
+      "doi": "10.1021/acs.langmuir.4c03843",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Synthesis of Anisotropic Gold Microparticles via L‐Glutathione‐Mediated Pathways in Droplet Microfluidics",
+      "revista": "Particle &amp; Particle Systems Characterization",
+      "tipo": "journal-article",
+      "autores": [
+        "Zhenxu Yang",
+        "Qiankun Yin",
+        "Mengfan He",
+        "Shin‐Wei Chong",
+        "Zhejun Xu",
+        "Xiaochen Liu",
+        "Christopher Vega‐Sánchez",
+        "Arun Jaiswal",
+        "Daniele Vigolo",
+        "Ken‐Tye Yong"
+      ],
+      "año": "2024",
+      "mes": "6",
+      "dia": "7",
+      "doi": "10.1002/ppsc.202400056",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Fluid Slip and Drag Reduction on Liquid-Infused Surfaces under High Static Pressure",
+      "revista": "Langmuir",
+      "tipo": "journal-article",
+      "autores": [
+        "Christopher Vega-Sánchez",
+        "Chiara Neto"
+      ],
+      "año": "2024",
+      "mes": "2",
+      "dia": "15",
+      "doi": "10.1021/acs.langmuir.3c03792",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Slightly Depleted Lubricant-Infused Surfaces Are No Longer Slippery",
+      "revista": "Langmuir",
+      "tipo": "journal-article",
+      "autores": [
+        "Christopher Vega-Sánchez",
+        "Chiara Neto"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "16",
+      "doi": "10.1021/acs.langmuir.2c01412",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Detection of Nanobubbles on Lubricant-Infused Surfaces Using AFM Meniscus Force Measurements",
+      "revista": "Langmuir",
+      "tipo": "journal-article",
+      "autores": [
+        "Sam Peppou-Chapman",
+        "Christopher Vega-Sánchez",
+        "Chiara Neto"
+      ],
+      "año": "2022",
+      "mes": "8",
+      "dia": "12",
+      "doi": "10.1021/acs.langmuir.2c01411",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Pressure Drop Measurements in Microfluidic Devices: A Review on the Accurate Quantification of Interfacial Slip",
+      "revista": "Advanced Materials Interfaces",
+      "tipo": "journal-article",
+      "autores": [
+        "Christopher Vega‐Sánchez",
+        "Chiara Neto"
+      ],
+      "año": "2021",
+      "mes": "12",
+      "dia": "13",
+      "doi": "10.1002/admi.202101641",
+      "fuente": "crossref_doi"
+    },
+    {
+      "titulo": "Nanobubbles explain the large slip observed on lubricant-infused surfaces",
+      "revista": "Nature Communications",
+      "tipo": "journal-article",
+      "autores": [
+        "Christopher Vega-Sánchez",
+        "Sam Peppou-Chapman",
+        "Liwen Zhu",
+        "Chiara Neto"
+      ],
+      "año": "2022",
+      "mes": "1",
+      "dia": "17",
+      "doi": "10.1038/s41467-022-28016-1",
+      "fuente": "crossref_doi"
+    }
+  ],
+  "carrera": [
+    {
+      "categoria": "Profesor Asociado",
+      "fecha": "08/03/2024"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "3",
+      "licTotal": "14",
+      "licDesarrollo": "0",
+      "mscReciente": "1",
+      "mscTotal": "3",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

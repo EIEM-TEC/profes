@@ -1,0 +1,473 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Datos y evidencia curricular de una persona",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "../schemas/persona.schema.json"
+    },
+    "version": {
+      "const": 1
+    },
+    "codigo": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}[0-9]$"
+    },
+    "datos": {
+      "type": "object",
+      "properties": {
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cedula": {
+          "type": "string"
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "telefono": {
+          "type": "string"
+        },
+        "correo": {
+          "type": "string"
+        },
+        "oficina": {
+          "type": "string"
+        },
+        "escuela": {
+          "type": "string"
+        },
+        "sede": {
+          "type": "string"
+        },
+        "orcid": {
+          "type": "string"
+        },
+        "tipoNom": {
+          "type": "string"
+        },
+        "fechaCon": {
+          "type": "string"
+        },
+        "colegio": {
+          "type": "string"
+        },
+        "idCol": {
+          "type": "string"
+        },
+        "incCol": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "nombre",
+        "cedula",
+        "titulo",
+        "telefono",
+        "correo",
+        "oficina",
+        "escuela",
+        "sede",
+        "orcid",
+        "tipoNom",
+        "fechaCon",
+        "colegio",
+        "idCol",
+        "incCol"
+      ],
+      "additionalProperties": false
+    },
+    "grados": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "grado": {
+            "type": "string"
+          },
+          "campo": {
+            "type": "string"
+          },
+          "institucion": {
+            "type": "string"
+          },
+          "pais": {
+            "type": "string"
+          },
+          "año": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "grado",
+          "campo",
+          "institucion",
+          "pais",
+          "año"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "experiencia_industria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "empresa": {
+            "type": "string"
+          },
+          "puesto": {
+            "type": "string"
+          },
+          "inicio": {
+            "type": "string"
+          },
+          "fin": {
+            "type": "string"
+          },
+          "descripcion": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "empresa",
+          "puesto",
+          "inicio",
+          "fin",
+          "descripcion"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "idiomas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "idioma": {
+            "type": "string"
+          },
+          "detalle": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "idioma",
+          "detalle"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "areas_interes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "cursos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "codCurso": {
+            "type": "string"
+          },
+          "curso": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "codCurso",
+          "curso"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "publicaciones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titulo": {
+            "type": "string"
+          },
+          "revista": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "autores": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "año": {
+            "type": "string"
+          },
+          "mes": {
+            "type": "string"
+          },
+          "dia": {
+            "type": "string"
+          },
+          "doi": {
+            "type": "string"
+          },
+          "fuente": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "titulo",
+          "revista",
+          "tipo",
+          "autores",
+          "año",
+          "mes",
+          "dia",
+          "doi",
+          "fuente"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "carrera": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "categoria": {
+            "type": "string"
+          },
+          "fecha": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "categoria",
+          "fecha"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "habilidades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "habilidad": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "habilidad"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "membresias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "abreviación": {
+            "type": "string"
+          },
+          "nombre": {
+            "type": "string"
+          },
+          "codigo_membresia": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "abreviación",
+          "nombre",
+          "codigo_membresia"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "publicaciones_descartadas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titulo": {
+            "type": "string"
+          },
+          "motivo": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "titulo",
+          "motivo"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "financiamiento": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "conicitActual": {
+            "type": "string"
+          },
+          "conicitTotal": {
+            "type": "string"
+          },
+          "agenciasActual": {
+            "type": "string"
+          },
+          "agenciasTotal": {
+            "type": "string"
+          },
+          "contratosActual": {
+            "type": "string"
+          },
+          "contratosTotal": {
+            "type": "string"
+          },
+          "otrosActual": {
+            "type": "string"
+          },
+          "otrosTotal": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "conicitActual",
+          "conicitTotal",
+          "agenciasActual",
+          "agenciasTotal",
+          "contratosActual",
+          "contratosTotal",
+          "otrosActual",
+          "otrosTotal"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "supervision_tfg": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "licReciente": {
+            "type": "string"
+          },
+          "licTotal": {
+            "type": "string"
+          },
+          "licDesarrollo": {
+            "type": "string"
+          },
+          "mscReciente": {
+            "type": "string"
+          },
+          "mscTotal": {
+            "type": "string"
+          },
+          "mscDesarrollo": {
+            "type": "string"
+          },
+          "phdReciente": {
+            "type": "string"
+          },
+          "phdTotal": {
+            "type": "string"
+          },
+          "phdDesarrollo": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "licReciente",
+          "licTotal",
+          "licDesarrollo",
+          "mscReciente",
+          "mscTotal",
+          "mscDesarrollo",
+          "phdReciente",
+          "phdTotal",
+          "phdDesarrollo"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "premios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "premios": {
+            "type": "string"
+          },
+          "homenajes": {
+            "type": "string"
+          },
+          "info": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "premios",
+          "homenajes",
+          "info"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "ensenanza_previa": {
+      "type": "object",
+      "properties": {
+        "ensPriv": {
+          "type": "string"
+        },
+        "ensVirt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ensPriv",
+        "ensVirt"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "$schema",
+    "version",
+    "codigo",
+    "datos",
+    "grados",
+    "experiencia_industria",
+    "idiomas",
+    "areas_interes",
+    "cursos",
+    "publicaciones",
+    "carrera",
+    "habilidades",
+    "membresias",
+    "publicaciones_descartadas",
+    "financiamiento",
+    "supervision_tfg",
+    "premios",
+    "ensenanza_previa"
+  ],
+  "additionalProperties": false
+}

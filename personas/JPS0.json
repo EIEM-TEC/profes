@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "JPS0",
+  "datos": {
+    "nombre": "Juan Francisco Piedra Segura",
+    "cedula": "303960968",
+    "titulo": "Lic.",
+    "telefono": "25509354",
+    "correo": "jpiedra@itcr.ac.cr",
+    "oficina": "2",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Contratado por tiempo definido",
+    "fechaCon": "01/02/2009",
+    "colegio": "CFIA",
+    "idCol": "IMI-18731",
+    "incCol": "01/01/1900"
+  },
+  "grados": [
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2007"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Sistemas eléctricos de potencia"
+    },
+    {
+      "area": "Diseño eléctrico"
+    },
+    {
+      "area": "Gestión integral de la energía;eficiencia enérgetica;energías renovables y gestión de la energía"
+    },
+    {
+      "area": "Sistemas de almacenamiento de energía y movilidad eléctrica"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "01/01/2025"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "1",
+      "licTotal": "3",
+      "licDesarrollo": "1",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

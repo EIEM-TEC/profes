@@ -1,13 +1,16 @@
 import pandas as pd
 from datetime import datetime
+from pathlib import Path
+import json
+from cv_data import read_table, ROOT
 
 today = pd.to_datetime(datetime.today().date())
 
-datos = pd.read_csv("00_datos.csv")
-grados = pd.read_csv("01_grados.csv")
-publicaciones = pd.read_csv("06_publicaciones.csv")
-proyectos = pd.read_csv("08_proyectos_inv_ext.csv")
-carrera = pd.read_csv("07_carrera.csv")
+datos = read_table("datos")
+grados = read_table("grados")
+publicaciones = read_table("publicaciones")
+proyectos = read_table("proyectos_inv_ext")
+carrera = read_table("carrera")
 
 
 tabla = datos[["codigo","nombre","cedula","correo","fechaCon"]].copy()
@@ -23,10 +26,10 @@ jerarquia = {
 }
 
 grados["jerarquia"] = grados["grado"].map(jerarquia)
-df_max = grados.loc[grados.groupby("codigo")["jerarquia"].idxmax()]
+df_max = grados.loc[grados[grados["jerarquia"].notna()].groupby("codigo")["jerarquia"].idxmax()]
 tabla["grado"] = tabla["codigo"].map(df_max.set_index("codigo")["grado"])
 
-tabla["fechaCon"] = pd.to_datetime(tabla["fechaCon"], format="%d/%m/%Y")
+tabla["fechaCon"] = pd.to_datetime(tabla["fechaCon"], format="%d/%m/%Y", errors="coerce")
 tabla["expUniv"] = (today - tabla["fechaCon"]).dt.days // 365
 tabla.drop(columns="fechaCon",inplace=True)
 
@@ -50,4 +53,5 @@ propp.columns = ["codigo", "pro5a"]
 tabla = tabla.merge(propp, on="codigo", how="left")
 tabla["pro5a"] = tabla["pro5a"].fillna(0).astype(int)
 
-tabla.to_csv('tabla.csv',index=False)
+(ROOT / 'outputs').mkdir(exist_ok=True)
+(ROOT / 'outputs/tabla.json').write_text(tabla.to_json(orient='records', force_ascii=False, indent=2), encoding='utf-8')

@@ -1,0 +1,418 @@
+{
+  "$schema": "schemas/proyectos.schema.json",
+  "version": 1,
+  "proyectos": [
+    {
+      "participantes": [
+        "JRH0",
+        "CVS0"
+      ],
+      "numProy": "0000-0136-0036",
+      "proyecto": "Diseño e implementación de un Sistema de Espectroscopia de impedancia eléctrica para aplicaciones en Bioingeniería",
+      "inicio": "01/01/2016",
+      "fin": "31/12/2019",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería en Electrónica"
+    },
+    {
+      "participantes": [
+        "JRH0"
+      ],
+      "numProy": "5402-1701-1001",
+      "proyecto": "Programa de Energías Limpias del Instituto Tecnológico de Costa Rica (PELTEC)",
+      "inicio": "01/01/2010",
+      "fin": "31/12/2012",
+      "tipo": "Investigación",
+      "nombre": "Química"
+    },
+    {
+      "participantes": [
+        "JRH0"
+      ],
+      "numProy": "0000-0134-1019",
+      "proyecto": "Desarrollo de un sistema integrado para la prueba de sistemas de potencian CubeSats",
+      "inicio": "01/01/2022",
+      "fin": "30/06/2024",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "JRH0",
+        "JMJ0",
+        "LCG0"
+      ],
+      "numProy": "00-0134-1016",
+      "proyecto": "Diagnóstico del potencial para la transformación digital de las Asociaciones Administradoras de Acueductos Rurales (ASADAS) en la Región Chorotega",
+      "inicio": "01/01/2022",
+      "fin": "30/06/2023",
+      "tipo": "Extensión",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "JRH0",
+        "JMJ0"
+      ],
+      "numProy": "1341023",
+      "proyecto": "Desarrollo de un plan piloto de digitalización en ASADAS: hacia un mejor aprovechamiento del recurso hídrico mediante la incorporación de sistemas IoT",
+      "inicio": "15/05/2023",
+      "fin": "31/12/2023",
+      "tipo": "Extensión",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "JRH0",
+        "JMJ0",
+        "GGR0"
+      ],
+      "numProy": "0000-0134-1025",
+      "proyecto": "Mantenimiento predictivo: desarrollo de sistemas de diagnóstico y pronóstico",
+      "inicio": "01/01/2024",
+      "fin": "31/12/2025",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "JRH0"
+      ],
+      "numProy": "1341029",
+      "proyecto": "Desarrollo de un sistema de monitoreo y alerta para la detección de la exposición al calor en labores agrícolas: Aplicación en la zafra de la caña de azúcar",
+      "inicio": "01/01/2025",
+      "fin": "31/12/2027",
+      "tipo": "Investigación",
+      "nombre": " Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "JRH0"
+      ],
+      "numProy": "1460108",
+      "proyecto": "Desarrollo de una plataforma tecnológica escalable y modular para el registro de variables físicas y químicas asociadas a la calidad y abundancia del agua potable",
+      "inicio": "01/01/2025",
+      "fin": "31/12/2027",
+      "tipo": "Investigación",
+      "nombre": "Química"
+    },
+    {
+      "participantes": [
+        "JRH0",
+        "JMJ0"
+      ],
+      "numProy": "1340030",
+      "proyecto": "ASADAS-IoT: Desarrollo y transferencia de una plataforma tecnológica escalable; modular y abierta de para la ASADA de Paso Ancho; Oreamuno; Cartago",
+      "inicio": "01/01/2025",
+      "fin": "31/12/2026",
+      "tipo": "Extensión",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "IVG0"
+      ],
+      "numProy": "5402-1353-1801",
+      "proyecto": "Utilización de madera en pequeños talleres de artesanías y elaboración de muebles en la comunidad de sarchí",
+      "inicio": "01/01/2008",
+      "fin": "30/06/2008",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería en Seguridad Laboral e Higiene Ambiental"
+    },
+    {
+      "participantes": [
+        "IVG0"
+      ],
+      "numProy": "5402-1401-1011",
+      "proyecto": "Eficiencia y validación de secadoras solares de madera aserrada para pequeña y mediana industria",
+      "inicio": "01/01/2009",
+      "fin": "31/12/2010",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Forestal"
+    },
+    {
+      "participantes": [
+        "OGC0",
+        "LGG0"
+      ],
+      "numProy": "5402-1341-0901",
+      "proyecto": "Diseño de propuesta metodológica para reducción de fallas de los motores trifásicos de inducción en Costa Rica",
+      "inicio": "01/01/2009",
+      "fin": "30/12/2009",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "OGC0",
+        "LMS0"
+      ],
+      "numProy": "5402-1341-1001",
+      "proyecto": "Diseño de experimentos para la obtención de modelos de fallas en motores trifásicos de inducción",
+      "inicio": "01/01/2010",
+      "fin": "31/12/2011",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "IVG0"
+      ],
+      "numProy": "5402-1353-2301",
+      "proyecto": "Evaluación de exposición ocupacional a isocianatos en procesos de aplicación de lacas y pintura en Mueblerías y Talleres de Enderezado y Pintura de Vehículos",
+      "inicio": "01/01/2010",
+      "fin": "30/12/2012",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería en Seguridad Laboral e Higiene Ambiental"
+    },
+    {
+      "participantes": [
+        "LMS0"
+      ],
+      "numProy": "5402-1341-1101",
+      "proyecto": "Diseño e implementación de los algoritmos para controlar dos celdas flexibles de manufactura usando el método aproximación basada en matrices",
+      "inicio": "01/01/2011",
+      "fin": "31/12/2011",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "OGC0",
+        "LMS0"
+      ],
+      "numProy": "5402-1341-1201",
+      "proyecto": "Validación de la propuesta metodológica:\"Diseño de una propuesta para la reducción de fallas de los motores trifásicos de inducción\"",
+      "inicio": "01/01/2011",
+      "fin": "31/12/2011",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "OGC0",
+        "JAC0",
+        "LMS0"
+      ],
+      "numProy": "5402-1341-1301",
+      "proyecto": "Sistema Experto para Motores Asistido por Temperatura (SEMAT)",
+      "inicio": "01/07/2012",
+      "fin": "31/12/2016",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "MMC0",
+        "CVS0"
+      ],
+      "numProy": "5401-1341-1401",
+      "proyecto": "i-Plare Reactor: Simulación y diseño de un reactor para gasificación por plasma",
+      "inicio": "01/01/2014",
+      "fin": "31/12/2015",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "CPS0",
+        "MMC0"
+      ],
+      "numProy": "5402-1341-1501",
+      "proyecto": "Implementación de un reactor de plasma de Descarga de Barrera Dieléctrica (DBD) para el tratamiento de agua",
+      "inicio": "01/01/2014",
+      "fin": "31/12/2015",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "LGG0"
+      ],
+      "numProy": "5402-1801-0492",
+      "proyecto": "Situación del Mantenimiento en Costa Rica",
+      "inicio": "01/07/2014",
+      "fin": "30/06/2015",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "LMS0"
+      ],
+      "numProy": "5402-1801-0505",
+      "proyecto": "Síntesis del Diagnosticador de fallas en un sistema de eventos discretos usando redes de petri coloreadas",
+      "inicio": "01/07/2015",
+      "fin": "31/12/2016",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "GRN0"
+      ],
+      "numProy": "0000-0134-1012",
+      "proyecto": "I-Plare Reactor 2: Optimización de un reactor de gasificación por plasma",
+      "inicio": "01/01/2016",
+      "fin": "31/12/2017",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "COZ0"
+      ],
+      "numProy": "0000-0134-1014",
+      "proyecto": "Estudio de materiales diseño y métodos de manufactura aditiva para estructura modular de soporte para bobinas superconductoras",
+      "inicio": "01/01/2017",
+      "fin": "31/12/2018",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "LMS0"
+      ],
+      "numProy": "5402-1341-1601",
+      "proyecto": "Tarjeta Electrónica de potencia para administrar conexiones eléctricas de dos cadenas de paneles solares",
+      "inicio": "27/02/2017",
+      "fin": "31/12/2018",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "GRN0",
+        "FMG0",
+        "COZ0",
+        "NUS0"
+      ],
+      "numProy": "0000-0134-1015",
+      "proyecto": "Optimización de un perfil aerodinámico de una turbina eólica de eje horizontal para aplicaciones de pequeña escala en zonas boscosas",
+      "inicio": "01/01/2018",
+      "fin": "04/02/2021",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "LMS0"
+      ],
+      "numProy": "5402-1341-1701",
+      "proyecto": "Diagnostico y gestión de fallos en arreglos de paneles solares basados en algoritmos livianos: bajo el paradigma de computación de borde",
+      "inicio": "18/02/2019",
+      "fin": "04/02/2021",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "GGR0",
+        "GRN0"
+      ],
+      "numProy": "5402-1341-1801",
+      "proyecto": "Modelado de la futura penetración de Vehículos Eléctricos para realizar estudios de eléctricos y ambientales para Costa Rica",
+      "inicio": "01/01/2020",
+      "fin": "31/12/2022",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "LMS0"
+      ],
+      "numProy": "5402-1360-4201",
+      "proyecto": "Identificación de fallas en instalaciones solares fotovoltaicas",
+      "inicio": "01/01/2020",
+      "fin": "30/06/2023",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "JMH0"
+      ],
+      "numProy": "5402-1360-4301",
+      "proyecto": "Sistema robotizado semiautomático para limpieza de cielorrasos metálicos en industria y matrices de paneles fotovoltaicos",
+      "inicio": "01/01/2020",
+      "fin": "31/12/2022",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electrónica"
+    },
+    {
+      "participantes": [
+        "GRN0",
+        "MJC0",
+        "JMJ0",
+        "LMS0"
+      ],
+      "numProy": "0000-0134-1017",
+      "proyecto": "Desempeño de turbinas eólicas de eje horizontal con dispositivos de control de flujo en condiciones de turbulencia",
+      "inicio": "07/01/2022",
+      "fin": "30/06/2024",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "RMC0",
+        "JMJ0",
+        "LMS0",
+        "GRN0"
+      ],
+      "numProy": "0000-0134-1018",
+      "proyecto": "Requerimientos para lograr la factibilidad de turbinas eólicas comerciales de pequeña escala en Costa Rica",
+      "inicio": "07/01/2022",
+      "fin": "30/06/2024",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "GGR0"
+      ],
+      "numProy": "5402-1341-1901",
+      "proyecto": "Estimación del Límite Técnico permisible para la penetración de energías renovables y generación distribuida en el Sistema Eléctrico Nacional",
+      "inicio": "01/01/2023",
+      "fin": "31/12/2024",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "CVS0",
+        "JGF0",
+        "JRG0"
+      ],
+      "numProy": "0000-0134-1024",
+      "proyecto": "eWave 2.0: Validación experimental de una estrategia de control óptimo para un sistema de conversión de la energía de las olas para maximizar el aprovechamiento de la energía oceánica",
+      "inicio": "01/01/2024",
+      "fin": "31/12/2025",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "LMS0",
+        "CVS0"
+      ],
+      "numProy": "0000-0134-1026",
+      "proyecto": "Sistema de enfriamiento pasivo para paneles fotovoltaicos mono-faciales",
+      "inicio": "01/01/2024",
+      "fin": "31/12/2025",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería Electromecánica"
+    },
+    {
+      "participantes": [
+        "NUS0"
+      ],
+      "numProy": "0000-0149-0036",
+      "proyecto": "Estudio del comportamiento biomecánico-osteointegración de implantes biomédicos procesados con tecnologías de manufactura avanzada",
+      "inicio": "01/01/2024",
+      "fin": "31/12/2026",
+      "tipo": "Investigación",
+      "nombre": "Ingeniería en Materiales"
+    }
+  ]
+}

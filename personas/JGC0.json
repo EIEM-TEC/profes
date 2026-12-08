@@ -1,0 +1,94 @@
+{
+  "$schema": "../schemas/persona.schema.json",
+  "version": 1,
+  "codigo": "JGC0",
+  "datos": {
+    "nombre": "Joshua Guzmán Conejo",
+    "cedula": "112490161",
+    "titulo": "Lic.",
+    "telefono": "25509336",
+    "correo": "joguzman@itcr.ac.cr",
+    "oficina": "25",
+    "escuela": "Ingeniería Electromecánica",
+    "sede": "Cartago",
+    "orcid": "00",
+    "tipoNom": "Propiedad",
+    "fechaCon": "03/02/2014",
+    "colegio": "CFIA",
+    "idCol": "IMI-23497",
+    "incCol": "30/11/2011"
+  },
+  "grados": [
+    {
+      "grado": "Bachillerato",
+      "campo": "Enseñanza de Electromecánica",
+      "institucion": "Universidad Técnica Nacional",
+      "pais": "Costa Rica",
+      "año": "2012"
+    },
+    {
+      "grado": "Licenciatura",
+      "campo": "Ingeniería en Mantenimiento Industrial",
+      "institucion": "Instituto Tecnológico de Costa Rica",
+      "pais": "Costa Rica",
+      "año": "2011"
+    }
+  ],
+  "experiencia_industria": [],
+  "idiomas": [],
+  "areas_interes": [
+    {
+      "area": "Diseño y monitoreo de sistemas de agua y sistemas de vapor"
+    },
+    {
+      "area": "Ahorro energético"
+    },
+    {
+      "area": "Diseño de sistemas HVAC con Revit"
+    },
+    {
+      "area": "Análisis de datos"
+    }
+  ],
+  "cursos": [],
+  "publicaciones": [],
+  "carrera": [
+    {
+      "categoria": "Profesor Instructor",
+      "fecha": "03/02/2014"
+    }
+  ],
+  "habilidades": [],
+  "membresias": [
+    {
+      "abreviación": "CIHSE",
+      "nombre": "Código de Instalaciones Hidráulicas y Sanitarias en Edificaciones",
+      "codigo_membresia": ""
+    },
+    {
+      "abreviación": "CITEC",
+      "nombre": "Colegio de Ingenieros Tecnólogos",
+      "codigo_membresia": ""
+    }
+  ],
+  "publicaciones_descartadas": [],
+  "financiamiento": [],
+  "supervision_tfg": [
+    {
+      "licReciente": "10",
+      "licTotal": "27",
+      "licDesarrollo": "0",
+      "mscReciente": "0",
+      "mscTotal": "0",
+      "mscDesarrollo": "0",
+      "phdReciente": "0",
+      "phdTotal": "0",
+      "phdDesarrollo": "0"
+    }
+  ],
+  "premios": [],
+  "ensenanza_previa": {
+    "ensPriv": "",
+    "ensVirt": ""
+  }
+}

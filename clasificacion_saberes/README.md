@@ -1,3 +1,8 @@
+> Actualización de fuentes de CV (2026-12-07): los datos de personas y grados
+> ahora están en `personas/*.json`; las referencias a CSV numerados abajo son
+> históricas. La clasificación manual `output/personas_saberes.csv` sigue siendo
+> una fuente independiente y no se recalculó ni sustituyó desde los CV.
+
 # Clasificacion de profesores por saberes
 
 Script:
